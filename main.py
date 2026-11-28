@@ -12,7 +12,8 @@ if str(SRC_DIR) not in sys.path:
 
 from board import assign_images, generate_board, load_mnist_test
 from simulator import Simulator
-
+from navigation import run_robot
+from digit_classifier.classifier import DigitClassifier
 
 def adapt_goal(chatbot_goal):
     """Translate the chatbot goal to the format expected by Simulator."""
@@ -47,6 +48,16 @@ def main():
     simulator = Simulator(prohibited, images, simulator_goal)
     print("Environment ready:", simulator.observe())
 
+    clf = DigitClassifier()
+
+    def classify(image):
+        digit, confidence, _accepted = clf.classify_digit(image)
+        return digit, confidence
+
+    final_obs, robot = run_robot(simulator, classify, tau=clf.threshold)
+    print("Result:", final_obs["status"], "| moves:", final_obs["moves_used"],
+          "| score:", final_obs["score"])
+    print("\n".join(robot.log))
 
 if __name__ == "__main__":
     main()
