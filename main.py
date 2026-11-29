@@ -14,6 +14,8 @@ from board import assign_images, generate_board, load_mnist_test
 from simulator import Simulator
 from navigation import run_robot
 from digit_classifier.classifier import DigitClassifier
+from evaluation import evaluate_run
+
 
 def adapt_goal(chatbot_goal):
     """Translate the chatbot goal to the format expected by Simulator."""
@@ -38,7 +40,7 @@ def main():
         return
 
     # Use a fixed seed so the board and image assignment are repeatable.
-    seed = 1
+    seed = 5
     prohibited = generate_board(seed=seed)
     mnist_images, mnist_labels = load_mnist_test()
     images = assign_images(prohibited, mnist_images, mnist_labels, seed=seed)
@@ -58,6 +60,9 @@ def main():
     print("Result:", final_obs["status"], "| moves:", final_obs["moves_used"],
           "| score:", final_obs["score"])
     print("\n".join(robot.log))
+
+    final_obs, robot = run_robot(simulator, classify, tau=clf.threshold)
+    print(evaluate_run(simulator, final_obs))   
 
 if __name__ == "__main__":
     main()
