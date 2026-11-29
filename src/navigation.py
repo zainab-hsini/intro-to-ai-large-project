@@ -1,6 +1,7 @@
 from collections import deque
 from board import SIZE, START, EXIT, MAX_MOVES, MOVES, neighbors
 
+# HELPERS 
 # manhattan distance 
 def manhattan(a, b):
     return abs(a[0] - b[0]) + abs(a[1] - b[1])
@@ -12,19 +13,20 @@ def direction_between(a, b):
             return name
     raise ValueError(f"{a} and {b} are not adjacent")
 
-# BFS algorithm
+# BFS ALGORITHM 
 def bfs(start, safe):
     dist, prev = {start: 0}, {start: None}
-    queue = deque([start])
+    queue = deque([start]) # cells whose neighbors haven't been explored yet
     while queue:
         cur = queue.popleft()
         if cur == EXIT: # exit can be reached but is never expanded
             continue
-        for nb in neighbors(cur):
-            if nb in safe and nb not in dist:
+        for nb in neighbors(cur): 
+            if nb in safe and nb not in dist: 
                 dist[nb] = dist[cur] + 1
                 prev[nb] = cur
                 queue.append(nb)
+    # distance to each safe cell + cell that was expanded to find each cell 
     return dist, prev
 
 # rebuilds the route by starting at the goal returned by the BFS 
@@ -70,9 +72,9 @@ class Robot:
         if self._wants(cell, prediction, confidence): # if the digit is what we want 
             self.collected.add(cell) # collect it
             self.total += prediction # increment the count 
-            self.log.append(f"{cell}: collect {prediction} (conf {confidence:.2f})") # for debugging 
+            self.log.append(f"{cell}: collect {prediction} (conf {confidence:.5f})") # for debugging 
             return True
-        self.log.append(f"{cell}: skip {prediction} (conf {confidence:.2f})") # we're not confident enough
+        self.log.append(f"{cell}: skip {prediction} (conf {confidence:.5f})") # we're not confident enough
         return False
 
     # should the robot declare this digit and collect it ? 
@@ -86,20 +88,20 @@ class Robot:
             new_total = self.total + prediction 
             if new_total > self.param: # don't collect if it would overshoot
                 return False
-            return self._feasible(self.param - new_total)
+            return self._feasible(self.param - new_total) # if it's feasible we want to collect 
         return False
 
     # if the robot collect this digit, can it still hit the exact target afterwards? 
     def _feasible(self, remainder):
         if remainder == 0: 
             return True
-        digit_cells = SIZE * SIZE - 2 - 3    # minus start, exit, 3 prohibited
-        unseen = digit_cells - len([c for c in self.visited if c != START])
-        return unseen > 0 and remainder <= 9 * unseen
+        digit_cells = SIZE * SIZE - 2 - 3    # remaining digit cells minus start, exit, 3 prohibited
+        unseen = digit_cells - len([c for c in self.visited if c != START]) # what we still haven't seen 
+        return unseen > 0 and remainder <= 9 * unseen # we still have cells to explore and the remainder is larger than the max we can collect
 
     # returns the next adjacent cell the robot should walk to, or None to signal an early stop 
     def choose_move(self, position, moves_used):
-        if moves_used >= MAX_MOVES: # exceeded maximum 
+        if moves_used >= MAX_MOVES: # exceeded maximum, we can't move anymore 
             return None
         
         dist, prev = bfs(position, self.safe)
@@ -110,68 +112,70 @@ class Robot:
             return None
         path = path_to(prev, goal) # build path to target 
 
+        # there was a previous plan, and the robot is still somewhere on it
         if self.last_path and position in self.last_path:
-            old = self.last_path[self.last_path.index(position):]
-            if len(old) > 1 and old != path:
+            old = self.last_path[self.last_path.index(position):] # part of old route still ahead of the robor
+            if len(old) > 1 and old != path: # old path was not done yet, but we rerouted 
                 self.log.append(f"REPLAN at {position}: goal {old[-1]} -> {goal}, path {path}")
-        self.last_path = path
-        return path[1]
+        self.last_path = path # update last path 
+        return path[1] # next neighboring cell to go to 
 
     def _pick_goal(self, moves_used, dist):
-        finishing = self.kind == "fewest_steps" or \
-            (self.kind == "exact_total" and self.total == self.param)
-        if finishing:
+        # can the robot head to the exit cell now? 
+        finishing = self.kind == "fewest_steps" or (self.kind == "exact_total" and self.total == self.param)
+        if finishing: # if yes, go to EXIT 
             if EXIT in dist:
                 return EXIT
             return self._best_frontier(moves_used, dist, use_budget=False, lean=True)
 
-        # exploring phase: exact_total not yet met, or most_digit
+        # when the robot is exploring (collecting most copies or exact total)
         goal = self._best_frontier(moves_used, dist, use_budget=True, lean=False)
-        if goal is not None:
+        if goal is not None: # pick nearest known-safe, unvisited cell
             return goal
-        if self.kind == "exact_total":
-            return None                      # target unmet and nothing affordable: early stop
-        if EXIT in dist:
+        if self.kind == "exact_total": # we couldn't find a safe unvisited cell to explore, early stop 
+            return None
+        if EXIT in dist: # we couldn't find a safe unvisited cell, just leave if the mission is most_copies 
             return EXIT
-        return self._best_frontier(moves_used, dist, use_budget=False, lean=True)
+        return self._best_frontier(moves_used, dist, use_budget=False, lean=True) # explore towards exit 
 
+    # picks the next exploration target 
     def _best_frontier(self, moves_used, dist, use_budget, lean):
-        """Pick a known-safe, unvisited cell as the target.
-        lean=False: nearest first.  lean=True: BFS distance + Manhattan distance to exit."""
         best, best_key = None, None
-        for cell in self.safe:
+        for cell in self.safe: # loop through every safe unvisited cell 
             if cell in self.visited or cell == EXIT or cell not in dist:
                 continue
-            if use_budget:                   # budget check: can we still reach the exit?
-                back = bfs(cell, self.safe)[0].get(EXIT, manhattan(cell, EXIT))
-                if moves_used + dist[cell] + back > MAX_MOVES:
+            if use_budget: # if I go to this cell, can I still get to the exit within 40 moves?
+                # distance to EXIT using BFS, or Manhattan distance if no known path exists
+                back = bfs(cell, self.safe)[0].get(EXIT,manhattan(cell, EXIT))  
+                if moves_used + dist[cell] + back > MAX_MOVES: # already spent + distance to target cell + distance to exit
                     continue
-            cost = dist[cell] + (manhattan(cell, EXIT) if lean else 0)
-            key = (cost, manhattan(cell, EXIT), cell[0], cell[1])   # fixed tie-break
-            if best_key is None or key < best_key:
+            # lean = False -> explore the nearest cell 
+            # lean = True -> explore towards the exit 
+            cost = dist[cell] + (manhattan(cell,EXIT) if lean else 0) # estimated cost to nearest unexplored cell and exit after 
+            # to compare cells: by cost, then distance to exit, then north first, then west first 
+            key = (cost, manhattan(cell, EXIT), cell[0], cell[1])  
+            if best_key is None or key < best_key: # update best cell to go to 
                 best, best_key = cell, key
         return best
 
-
-# play one full run on a Simulator
+# ROBOT RUN  
 def run_robot(sim, classify, tau):
-    """classify(image) -> (digit, confidence). Returns (final observation, robot)."""
-    robot = Robot(sim.goal, tau)
-    obs = sim.observe()
-    robot.observe(obs["position"], obs["alarm"], None, 0.0)
+    robot = Robot(sim.goal, tau) 
+    obs = sim.observe() # what the robot gets from the board 
+    robot.observe(obs["position"], obs["alarm"], None, 0.0) 
 
-    while obs["status"] == "running":
+    while obs["status"] == "running": 
         nxt = robot.choose_move(obs["position"], obs["moves_used"])
         if nxt is None:
-            obs = sim.stop()                 # early stop (recorded as a failure)
+            obs = sim.stop() # early stop (recorded as a failure)
             break
         obs = sim.move(direction_between(obs["position"], nxt))
-        if obs["status"] != "running":       # reached exit, prohibited cell, or timeout
+        if obs["status"] != "running": # reached exit, prohibited cell, or timeout
             break
-        if obs["image"] is None:             # start cell has no digit (robot may backtrack through it)
+        if obs["image"] is None: # start cell has no digit (robot may backtrack through it)
             robot.observe(obs["position"], obs["alarm"], None, 0.0)
             continue
         digit, confidence = classify(obs["image"])
         if robot.observe(obs["position"], obs["alarm"], digit, confidence):
-            obs = sim.collect(digit)         # collecting costs no move
+            obs = sim.collect(digit) # collecting costs no move
     return obs, robot
