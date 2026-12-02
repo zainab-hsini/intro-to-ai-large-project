@@ -40,7 +40,7 @@ def main():
         return
 
     # Use a fixed seed so the board and image assignment are repeatable.
-    seed = 5
+    seed = 1
     prohibited = generate_board(seed=seed)
     mnist_images, mnist_labels = load_mnist_test()
     images = assign_images(prohibited, mnist_images, mnist_labels, seed=seed)

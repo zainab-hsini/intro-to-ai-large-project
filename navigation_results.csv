@@ -1,0 +1,1601 @@
+best_full_map,best_safe_robot,copies,mission,moves,optimal_moves,param,score,seconds,seed,solvable,status
+,,,fewest_steps,12,10,,,0.1972,0,,success
+,,,fewest_steps,14,10,,,0.0429,1,,success
+,,,fewest_steps,10,10,,,0.0483,2,,success
+,,,fewest_steps,10,10,,,0.0482,3,,success
+,,,fewest_steps,16,10,,,0.0581,4,,success
+,,,fewest_steps,16,10,,,0.073,5,,success
+,,,fewest_steps,16,10,,,0.0614,6,,success
+,,,fewest_steps,12,10,,,0.0583,7,,success
+,,,fewest_steps,14,10,,,0.0428,8,,success
+,,,fewest_steps,10,10,,,0.0465,9,,success
+,,,fewest_steps,14,10,,,0.054,10,,success
+,,,fewest_steps,10,10,,,0.0482,11,,success
+,,,fewest_steps,10,10,,,0.0481,12,,success
+,,,fewest_steps,16,10,,,0.061,13,,success
+,,,fewest_steps,16,10,,,0.0569,14,,success
+,,,fewest_steps,12,10,,,0.0455,15,,success
+,,,fewest_steps,10,10,,,0.0482,16,,success
+,,,fewest_steps,10,10,,,0.0481,17,,success
+,,,fewest_steps,14,10,,,0.0504,18,,success
+,,,fewest_steps,10,10,,,0.0482,19,,success
+,,,fewest_steps,14,10,,,0.0507,20,,success
+,,,fewest_steps,10,10,,,0.0451,21,,success
+,,,fewest_steps,20,10,,,0.0698,22,,success
+,,,fewest_steps,12,10,,,0.0548,23,,success
+,,,fewest_steps,12,10,,,0.0425,24,,success
+,,,fewest_steps,14,10,,,0.0514,25,,success
+,,,fewest_steps,12,10,,,0.0427,26,,success
+,,,fewest_steps,10,10,,,0.0484,27,,success
+,,,fewest_steps,14,10,,,0.0426,28,,success
+,,,fewest_steps,10,10,,,0.0479,29,,success
+,,,fewest_steps,10,10,,,0.0439,30,,success
+,,,fewest_steps,10,10,,,0.0421,31,,success
+,,,fewest_steps,14,10,,,0.0505,32,,success
+,,,fewest_steps,20,10,,,0.0633,33,,success
+,,,fewest_steps,16,10,,,0.0565,34,,success
+,,,fewest_steps,14,10,,,0.0546,35,,success
+,,,fewest_steps,10,10,,,0.0483,36,,success
+,,,fewest_steps,10,10,,,0.0422,37,,success
+,,,fewest_steps,10,10,,,0.0464,38,,success
+,,,fewest_steps,10,10,,,0.0482,39,,success
+,,,fewest_steps,12,10,,,0.0423,40,,success
+,,,fewest_steps,12,10,,,0.0533,41,,success
+,,,fewest_steps,14,10,,,0.0429,42,,success
+,,,fewest_steps,10,10,,,0.0387,43,,success
+,,,fewest_steps,10,10,,,0.0481,44,,success
+,,,fewest_steps,10,10,,,0.0481,45,,success
+,,,fewest_steps,10,10,,,0.0422,46,,success
+,,,fewest_steps,16,10,,,0.0572,47,,success
+,,,fewest_steps,12,10,,,0.0499,48,,success
+,,,fewest_steps,10,10,,,0.0468,49,,success
+,,,fewest_steps,10,10,,,0.044,50,,success
+,,,fewest_steps,20,10,,,0.0593,51,,success
+,,,fewest_steps,10,10,,,0.048,52,,success
+,,,fewest_steps,14,10,,,0.0423,53,,success
+,,,fewest_steps,10,10,,,0.0443,54,,success
+,,,fewest_steps,10,10,,,0.0442,55,,success
+,,,fewest_steps,16,10,,,0.053,56,,success
+,,,fewest_steps,12,10,,,0.0528,57,,success
+,,,fewest_steps,16,10,,,0.0611,58,,success
+,,,fewest_steps,14,10,,,0.0504,59,,success
+,,,fewest_steps,18,10,,,0.0554,60,,success
+,,,fewest_steps,12,10,,,0.0423,61,,success
+,,,fewest_steps,14,10,,,0.0725,62,,success
+,,,fewest_steps,10,10,,,0.048,63,,success
+,,,fewest_steps,10,10,,,0.0483,64,,success
+,,,fewest_steps,10,10,,,0.0482,65,,success
+,,,fewest_steps,12,10,,,0.0537,66,,success
+,,,fewest_steps,10,10,,,0.0423,67,,success
+,,,fewest_steps,18,10,,,0.0737,68,,success
+,,,fewest_steps,14,10,,,0.0751,69,,success
+,,,fewest_steps,16,10,,,0.0755,70,,success
+,,,fewest_steps,16,10,,,0.0629,71,,success
+,,,fewest_steps,14,10,,,0.0618,72,,success
+,,,fewest_steps,10,10,,,0.0465,73,,success
+,,,fewest_steps,16,10,,,0.0553,74,,success
+,,,fewest_steps,10,10,,,0.0437,75,,success
+,,,fewest_steps,10,10,,,0.0501,76,,success
+,,,fewest_steps,10,10,,,0.0416,77,,success
+,,,fewest_steps,10,10,,,0.0499,78,,success
+,,,fewest_steps,16,10,,,0.0719,79,,success
+,,,fewest_steps,14,10,,,0.0672,80,,success
+,,,fewest_steps,12,10,,,0.0441,81,,success
+,,,fewest_steps,16,10,,,0.0552,82,,success
+,,,fewest_steps,10,10,,,0.0281,83,,success
+,,,fewest_steps,10,10,,,0.0358,84,,success
+,,,fewest_steps,14,10,,,0.057,85,,success
+,,,fewest_steps,10,10,,,0.0505,86,,success
+,,,fewest_steps,10,10,,,0.0464,87,,success
+,,,fewest_steps,12,10,,,0.0635,88,,success
+,,,fewest_steps,14,10,,,0.0395,89,,success
+,,,fewest_steps,12,10,,,0.0445,90,,success
+,,,fewest_steps,10,10,,,0.0499,91,,success
+,,,fewest_steps,10,10,,,0.0509,92,,success
+,,,fewest_steps,16,10,,,0.0529,93,,success
+,,,fewest_steps,14,10,,,0.0423,94,,success
+,,,fewest_steps,10,10,,,0.0442,95,,success
+,,,fewest_steps,20,10,,,0.068,96,,success
+,,,fewest_steps,14,10,,,0.0464,97,,success
+,,,fewest_steps,10,10,,,0.048,98,,success
+,,,fewest_steps,10,10,,,0.0481,99,,success
+1,1,0,most_digit,40,,0,,0.0722,0,,success
+6,5,2,most_digit,40,,0,,0.0581,1,,success
+1,1,0,most_digit,36,,0,,0.0731,2,,success
+2,2,0,most_digit,40,,0,,0.0787,3,,success
+6,6,0,most_digit,40,,0,,0.058,4,,success
+1,1,0,most_digit,40,,0,,0.0607,5,,success
+3,3,0,most_digit,40,,0,,0.0635,6,,success
+4,4,1,most_digit,40,,0,,0.0702,7,,success
+4,4,0,most_digit,40,,0,,0.0729,8,,success
+2,2,0,most_digit,38,,0,,0.0869,9,,success
+2,2,0,most_digit,40,,0,,0.0755,10,,success
+1,1,0,most_digit,40,,0,,0.073,11,,success
+1,1,0,most_digit,40,,0,,0.0705,12,,success
+2,2,0,most_digit,40,,0,,0.0548,13,,success
+3,3,0,most_digit,40,,0,,0.0626,14,,success
+3,2,1,most_digit,40,,0,,0.0699,15,,success
+1,1,0,most_digit,40,,0,,0.0819,16,,success
+4,2,0,most_digit,38,,0,,0.0675,17,,success
+2,2,0,most_digit,38,,0,,0.0821,18,,success
+1,1,0,most_digit,38,,0,,0.0678,19,,success
+1,1,0,most_digit,40,,0,,0.0659,20,,success
+3,2,0,most_digit,40,,0,,0.066,21,,success
+1,1,0,most_digit,40,,0,,0.0579,22,,success
+2,1,0,most_digit,40,,0,,0.0629,23,,success
+6,5,0,most_digit,40,,0,,0.0748,24,,success
+2,2,2,most_digit,40,,0,,0.0805,25,,success
+2,2,0,most_digit,40,,0,,0.0697,26,,success
+0,0,0,most_digit,40,,0,,0.0785,27,,success
+1,1,0,most_digit,38,,0,,0.0711,28,,success
+3,3,0,most_digit,40,,0,,0.0779,29,,success
+5,5,1,most_digit,40,,0,,0.0692,30,,success
+4,4,1,most_digit,40,,0,,0.0646,31,,success
+5,5,0,most_digit,38,,0,,0.0576,32,,success
+3,2,0,most_digit,40,,0,,0.0623,33,,success
+3,3,0,most_digit,40,,0,,0.054,34,,success
+3,3,0,most_digit,40,,0,,0.0655,35,,success
+4,4,0,most_digit,40,,0,,0.0707,36,,success
+2,2,1,most_digit,40,,0,,0.0768,37,,success
+4,2,0,most_digit,40,,0,,0.0594,38,,success
+3,2,1,most_digit,40,,0,,0.0583,39,,success
+4,4,2,most_digit,40,,0,,0.0651,40,,success
+5,5,0,most_digit,38,,0,,0.054,41,,success
+1,1,0,most_digit,40,,0,,0.0662,42,,success
+4,4,0,most_digit,40,,0,,0.0605,43,,success
+2,2,0,most_digit,38,,0,,0.0657,44,,success
+4,4,1,most_digit,40,,0,,0.0576,45,,success
+2,2,0,most_digit,40,,0,,0.0757,46,,success
+5,5,2,most_digit,40,,0,,0.0623,47,,success
+2,2,0,most_digit,40,,0,,0.0744,48,,success
+1,1,0,most_digit,40,,0,,0.0764,49,,success
+3,3,0,most_digit,40,,0,,0.0788,50,,success
+5,5,1,most_digit,40,,0,,0.0453,51,,success
+3,2,1,most_digit,40,,0,,0.0717,52,,success
+1,0,0,most_digit,36,,0,,0.0485,53,,success
+6,6,0,most_digit,38,,0,,0.0778,54,,success
+3,3,1,most_digit,40,,0,,0.0786,55,,success
+2,2,1,most_digit,40,,0,,0.0664,56,,success
+1,1,0,most_digit,40,,0,,0.0789,57,,success
+5,5,1,most_digit,40,,0,,0.0588,58,,success
+3,3,0,most_digit,40,,0,,0.0733,59,,success
+3,3,1,most_digit,40,,0,,0.0549,60,,success
+4,4,1,most_digit,40,,0,,0.0683,61,,success
+3,3,0,most_digit,40,,0,,0.072,62,,success
+3,3,0,most_digit,38,,0,,0.0598,63,,success
+1,1,1,most_digit,40,,0,,0.0649,64,,success
+4,4,0,most_digit,40,,0,,0.073,65,,success
+2,2,0,most_digit,40,,0,,0.0745,66,,success
+3,3,2,most_digit,34,,0,,0.0619,67,,success
+2,2,0,most_digit,40,,0,,0.0595,68,,success
+6,5,1,most_digit,40,,0,,0.0564,69,,success
+5,5,1,most_digit,32,,0,,0.0524,70,,success
+4,4,1,most_digit,40,,0,,0.0584,71,,success
+5,5,1,most_digit,40,,0,,0.0696,72,,success
+3,3,1,most_digit,40,,0,,0.0666,73,,success
+2,2,1,most_digit,40,,0,,0.0562,74,,success
+2,2,0,most_digit,40,,0,,0.0708,75,,success
+6,6,0,most_digit,40,,0,,0.0702,76,,success
+4,3,0,most_digit,40,,0,,0.0578,77,,success
+3,3,0,most_digit,38,,0,,0.0629,78,,success
+1,1,0,most_digit,40,,0,,0.0547,79,,success
+7,7,2,most_digit,36,,0,,0.0459,80,,success
+5,5,0,most_digit,40,,0,,0.0692,81,,success
+4,4,0,most_digit,40,,0,,0.0643,82,,success
+0,0,0,most_digit,40,,0,,0.0747,83,,success
+7,5,2,most_digit,40,,0,,0.0752,84,,success
+3,2,1,most_digit,38,,0,,0.0606,85,,success
+2,2,0,most_digit,38,,0,,0.0726,86,,success
+1,1,0,most_digit,38,,0,,0.053,87,,success
+4,4,0,most_digit,40,,0,,0.0502,88,,success
+1,1,0,most_digit,40,,0,,0.0509,89,,success
+3,3,0,most_digit,40,,0,,0.0758,90,,success
+6,6,1,most_digit,38,,0,,0.0748,91,,success
+4,4,2,most_digit,40,,0,,0.0588,92,,success
+1,1,0,most_digit,40,,0,,0.0572,93,,success
+3,2,1,most_digit,40,,0,,0.0584,94,,success
+2,2,1,most_digit,40,,0,,0.051,95,,success
+5,5,0,most_digit,40,,0,,0.0591,96,,success
+5,5,1,most_digit,38,,0,,0.0532,97,,success
+3,3,0,most_digit,40,,0,,0.059,98,,success
+5,5,1,most_digit,38,,0,,0.0583,99,,success
+7,6,0,most_digit,40,,1,,0.0072,0,,success
+3,2,0,most_digit,40,,1,,0.006,1,,success
+2,2,0,most_digit,36,,1,,0.0053,2,,success
+4,3,0,most_digit,40,,1,,0.0064,3,,success
+5,5,0,most_digit,40,,1,,0.0058,4,,success
+6,6,0,most_digit,40,,1,,0.0088,5,,success
+5,5,0,most_digit,40,,1,,0.0078,6,,success
+3,3,0,most_digit,40,,1,,0.0065,7,,success
+3,3,0,most_digit,40,,1,,0.0095,8,,success
+3,3,0,most_digit,38,,1,,0.0074,9,,success
+4,4,0,most_digit,40,,1,,0.008,10,,success
+4,4,0,most_digit,40,,1,,0.0054,11,,success
+1,1,0,most_digit,40,,1,,0.0068,12,,success
+3,3,0,most_digit,40,,1,,0.0069,13,,success
+6,6,0,most_digit,40,,1,,0.0064,14,,success
+6,4,0,most_digit,40,,1,,0.0094,15,,success
+5,5,0,most_digit,40,,1,,0.0059,16,,success
+2,2,0,most_digit,38,,1,,0.0042,17,,success
+4,4,0,most_digit,38,,1,,0.0058,18,,success
+4,3,0,most_digit,38,,1,,0.005,19,,success
+3,3,0,most_digit,40,,1,,0.0064,20,,success
+3,3,0,most_digit,40,,1,,0.0069,21,,success
+3,3,0,most_digit,40,,1,,0.0112,22,,success
+6,6,0,most_digit,40,,1,,0.0043,23,,success
+1,1,0,most_digit,40,,1,,0.0058,24,,success
+4,4,0,most_digit,40,,1,,0.0061,25,,success
+5,2,0,most_digit,40,,1,,0.0064,26,,success
+10,10,0,most_digit,40,,1,,0.0057,27,,success
+5,5,0,most_digit,38,,1,,0.0114,28,,success
+3,3,0,most_digit,40,,1,,0.0055,29,,success
+3,3,0,most_digit,40,,1,,0.0091,30,,success
+4,4,0,most_digit,40,,1,,0.0087,31,,success
+2,1,0,most_digit,38,,1,,0.005,32,,success
+3,2,0,most_digit,40,,1,,0.0099,33,,success
+5,5,0,most_digit,40,,1,,0.0058,34,,success
+2,2,0,most_digit,40,,1,,0.0091,35,,success
+7,7,0,most_digit,40,,1,,0.0066,36,,success
+2,2,0,most_digit,40,,1,,0.0087,37,,success
+5,5,0,most_digit,40,,1,,0.0113,38,,success
+1,1,0,most_digit,40,,1,,0.0064,39,,success
+3,3,0,most_digit,40,,1,,0.0053,40,,success
+3,3,0,most_digit,38,,1,,0.006,41,,success
+4,4,0,most_digit,40,,1,,0.0102,42,,success
+5,5,0,most_digit,40,,1,,0.0086,43,,success
+5,5,0,most_digit,38,,1,,0.0058,44,,success
+3,3,0,most_digit,40,,1,,0.0055,45,,success
+3,3,0,most_digit,40,,1,,0.0081,46,,success
+2,2,0,most_digit,40,,1,,0.0064,47,,success
+5,5,0,most_digit,40,,1,,0.0065,48,,success
+3,3,0,most_digit,40,,1,,0.0083,49,,success
+2,2,0,most_digit,40,,1,,0.0072,50,,success
+5,5,0,most_digit,40,,1,,0.0089,51,,success
+2,2,0,most_digit,40,,1,,0.0077,52,,success
+4,3,0,most_digit,36,,1,,0.0044,53,,success
+3,3,0,most_digit,38,,1,,0.0058,54,,success
+2,2,0,most_digit,40,,1,,0.0069,55,,success
+6,6,0,most_digit,40,,1,,0.0102,56,,success
+6,6,0,most_digit,40,,1,,0.0069,57,,success
+10,10,0,most_digit,40,,1,,0.0069,58,,success
+5,5,0,most_digit,40,,1,,0.0056,59,,success
+4,4,0,most_digit,40,,1,,0.0085,60,,success
+4,4,0,most_digit,40,,1,,0.0055,61,,success
+2,2,0,most_digit,40,,1,,0.0091,62,,success
+5,5,0,most_digit,38,,1,,0.006,63,,success
+5,4,0,most_digit,40,,1,,0.0065,64,,success
+7,7,0,most_digit,40,,1,,0.0056,65,,success
+2,2,0,most_digit,40,,1,,0.0067,66,,success
+2,1,0,most_digit,34,,1,,0.0068,67,,success
+4,4,0,most_digit,40,,1,,0.0055,68,,success
+6,6,0,most_digit,40,,1,,0.0083,69,,success
+4,3,0,most_digit,32,,1,,0.005,70,,success
+4,4,0,most_digit,40,,1,,0.0068,71,,success
+3,3,0,most_digit,40,,1,,0.0063,72,,success
+6,5,0,most_digit,40,,1,,0.0071,73,,success
+3,3,0,most_digit,40,,1,,0.0084,74,,success
+3,3,0,most_digit,40,,1,,0.0071,75,,success
+0,0,0,most_digit,40,,1,,0.0062,76,,success
+5,5,0,most_digit,40,,1,,0.0058,77,,success
+5,4,0,most_digit,38,,1,,0.0055,78,,success
+3,3,0,most_digit,40,,1,,0.008,79,,success
+4,4,0,most_digit,36,,1,,0.0074,80,,success
+5,4,0,most_digit,40,,1,,0.007,81,,success
+2,2,0,most_digit,40,,1,,0.0078,82,,success
+2,2,0,most_digit,40,,1,,0.0105,83,,success
+3,3,0,most_digit,40,,1,,0.0077,84,,success
+2,2,0,most_digit,38,,1,,0.0051,85,,success
+5,5,0,most_digit,38,,1,,0.0054,86,,success
+6,6,0,most_digit,38,,1,,0.0059,87,,success
+4,3,0,most_digit,40,,1,,0.0048,88,,success
+4,4,0,most_digit,40,,1,,0.006,89,,success
+6,6,0,most_digit,40,,1,,0.0062,90,,success
+1,1,0,most_digit,38,,1,,0.0059,91,,success
+4,4,0,most_digit,40,,1,,0.0067,92,,success
+6,5,0,most_digit,40,,1,,0.0048,93,,success
+5,4,0,most_digit,40,,1,,0.0059,94,,success
+3,3,0,most_digit,40,,1,,0.0066,95,,success
+5,5,0,most_digit,40,,1,,0.0069,96,,success
+2,2,0,most_digit,38,,1,,0.005,97,,success
+2,2,0,most_digit,40,,1,,0.0064,98,,success
+3,3,0,most_digit,38,,1,,0.0061,99,,success
+3,3,1,most_digit,40,,2,,0.0072,0,,success
+2,1,1,most_digit,40,,2,,0.0059,1,,success
+4,4,1,most_digit,36,,2,,0.0052,2,,success
+3,3,2,most_digit,40,,2,,0.0064,3,,success
+1,1,1,most_digit,40,,2,,0.0058,4,,success
+2,2,1,most_digit,40,,2,,0.0087,5,,success
+3,3,1,most_digit,40,,2,,0.0075,6,,success
+1,1,0,most_digit,40,,2,,0.0064,7,,success
+3,1,1,most_digit,40,,2,,0.0092,8,,success
+3,2,2,most_digit,38,,2,,0.0073,9,,success
+3,2,2,most_digit,40,,2,,0.008,10,,success
+8,8,5,most_digit,40,,2,,0.0054,11,,success
+5,5,4,most_digit,40,,2,,0.0068,12,,success
+4,4,2,most_digit,40,,2,,0.0068,13,,success
+2,2,1,most_digit,40,,2,,0.0064,14,,success
+3,3,0,most_digit,40,,2,,0.0094,15,,success
+4,4,2,most_digit,40,,2,,0.006,16,,success
+4,4,3,most_digit,38,,2,,0.0042,17,,success
+4,4,1,most_digit,38,,2,,0.0058,18,,success
+3,3,2,most_digit,38,,2,,0.005,19,,success
+3,3,2,most_digit,40,,2,,0.0065,20,,success
+4,4,4,most_digit,40,,2,,0.0069,21,,success
+6,5,5,most_digit,40,,2,,0.0114,22,,success
+0,0,0,most_digit,40,,2,,0.0043,23,,success
+3,3,3,most_digit,40,,2,,0.0059,24,,success
+4,4,1,most_digit,40,,2,,0.0062,25,,success
+3,3,2,most_digit,40,,2,,0.0065,26,,success
+3,3,0,most_digit,40,,2,,0.0056,27,,success
+0,0,0,most_digit,38,,2,,0.0111,28,,success
+2,2,0,most_digit,40,,2,,0.0054,29,,success
+2,2,0,most_digit,40,,2,,0.0091,30,,success
+3,2,0,most_digit,40,,2,,0.0087,31,,success
+3,2,0,most_digit,38,,2,,0.0051,32,,success
+1,1,0,most_digit,40,,2,,0.0101,33,,success
+2,2,2,most_digit,40,,2,,0.0059,34,,success
+5,5,4,most_digit,40,,2,,0.0092,35,,success
+4,4,3,most_digit,40,,2,,0.0067,36,,success
+3,3,3,most_digit,40,,2,,0.0089,37,,success
+2,2,1,most_digit,40,,2,,0.0116,38,,success
+6,6,4,most_digit,40,,2,,0.0065,39,,success
+2,2,0,most_digit,40,,2,,0.0053,40,,success
+2,2,1,most_digit,38,,2,,0.0061,41,,success
+8,8,3,most_digit,40,,2,,0.0104,42,,success
+2,2,2,most_digit,40,,2,,0.0086,43,,success
+3,3,1,most_digit,38,,2,,0.0058,44,,success
+1,1,0,most_digit,40,,2,,0.0055,45,,success
+3,3,2,most_digit,40,,2,,0.0081,46,,success
+7,5,1,most_digit,40,,2,,0.0064,47,,success
+4,4,4,most_digit,40,,2,,0.0064,48,,success
+5,5,3,most_digit,40,,2,,0.0084,49,,success
+2,2,0,most_digit,40,,2,,0.0073,50,,success
+3,3,2,most_digit,40,,2,,0.009,51,,success
+2,2,0,most_digit,40,,2,,0.0077,52,,success
+3,2,0,most_digit,36,,2,,0.0044,53,,success
+4,3,1,most_digit,38,,2,,0.0058,54,,success
+4,4,4,most_digit,40,,2,,0.0069,55,,success
+2,2,1,most_digit,40,,2,,0.0103,56,,success
+0,0,0,most_digit,40,,2,,0.0069,57,,success
+1,1,0,most_digit,40,,2,,0.0069,58,,success
+5,5,1,most_digit,40,,2,,0.0055,59,,success
+0,0,0,most_digit,40,,2,,0.0085,60,,success
+2,2,2,most_digit,40,,2,,0.0054,61,,success
+3,2,2,most_digit,40,,2,,0.0089,62,,success
+1,1,1,most_digit,38,,2,,0.006,63,,success
+3,3,1,most_digit,40,,2,,0.0065,64,,success
+3,3,1,most_digit,40,,2,,0.0056,65,,success
+5,3,1,most_digit,40,,2,,0.0068,66,,success
+2,2,1,most_digit,34,,2,,0.0069,67,,success
+2,2,0,most_digit,40,,2,,0.0055,68,,success
+0,0,0,most_digit,40,,2,,0.0083,69,,success
+3,3,1,most_digit,32,,2,,0.0051,70,,success
+3,3,2,most_digit,40,,2,,0.007,71,,success
+5,5,4,most_digit,40,,2,,0.0064,72,,success
+4,4,0,most_digit,40,,2,,0.0073,73,,success
+2,2,1,most_digit,40,,2,,0.0086,74,,success
+6,6,3,most_digit,40,,2,,0.0072,75,,success
+2,2,1,most_digit,40,,2,,0.0062,76,,success
+1,1,1,most_digit,40,,2,,0.0058,77,,success
+3,3,2,most_digit,38,,2,,0.0055,78,,success
+3,2,1,most_digit,40,,2,,0.008,79,,success
+2,2,2,most_digit,36,,2,,0.0075,80,,success
+3,2,2,most_digit,40,,2,,0.0069,81,,success
+3,3,2,most_digit,40,,2,,0.0077,82,,success
+4,4,1,most_digit,40,,2,,0.0103,83,,success
+3,3,1,most_digit,40,,2,,0.0076,84,,success
+3,3,2,most_digit,38,,2,,0.005,85,,success
+4,4,2,most_digit,38,,2,,0.0053,86,,success
+3,3,3,most_digit,38,,2,,0.0058,87,,success
+2,2,2,most_digit,40,,2,,0.0047,88,,success
+1,1,0,most_digit,40,,2,,0.006,89,,success
+8,8,3,most_digit,40,,2,,0.0062,90,,success
+4,4,2,most_digit,38,,2,,0.006,91,,success
+0,0,0,most_digit,40,,2,,0.0067,92,,success
+3,3,1,most_digit,40,,2,,0.0048,93,,success
+2,2,1,most_digit,40,,2,,0.006,94,,success
+4,4,3,most_digit,40,,2,,0.0066,95,,success
+6,6,2,most_digit,40,,2,,0.0069,96,,success
+2,2,0,most_digit,38,,2,,0.0051,97,,success
+0,0,0,most_digit,40,,2,,0.0065,98,,success
+2,2,1,most_digit,38,,2,,0.0061,99,,success
+5,5,0,most_digit,40,,3,,0.0073,0,,success
+3,3,0,most_digit,40,,3,,0.0061,1,,success
+7,7,0,most_digit,36,,3,,0.0053,2,,success
+3,3,0,most_digit,40,,3,,0.0065,3,,success
+2,2,0,most_digit,40,,3,,0.006,4,,success
+5,5,0,most_digit,40,,3,,0.0089,5,,success
+2,2,0,most_digit,40,,3,,0.0079,6,,success
+4,4,0,most_digit,40,,3,,0.0067,7,,success
+4,3,0,most_digit,40,,3,,0.0095,8,,success
+5,4,0,most_digit,38,,3,,0.0074,9,,success
+3,3,0,most_digit,40,,3,,0.0084,10,,success
+2,2,1,most_digit,40,,3,,0.006,11,,success
+3,3,0,most_digit,40,,3,,0.0071,12,,success
+2,2,0,most_digit,40,,3,,0.0069,13,,success
+2,2,0,most_digit,40,,3,,0.0064,14,,success
+1,1,0,most_digit,40,,3,,0.0093,15,,success
+3,3,0,most_digit,40,,3,,0.0059,16,,success
+2,2,0,most_digit,38,,3,,0.0041,17,,success
+4,4,0,most_digit,38,,3,,0.0057,18,,success
+5,5,0,most_digit,38,,3,,0.0049,19,,success
+4,4,0,most_digit,40,,3,,0.0064,20,,success
+6,4,1,most_digit,40,,3,,0.0069,21,,success
+3,3,0,most_digit,40,,3,,0.0113,22,,success
+3,2,0,most_digit,40,,3,,0.0042,23,,success
+6,6,0,most_digit,40,,3,,0.0057,24,,success
+3,0,0,most_digit,40,,3,,0.0061,25,,success
+2,1,0,most_digit,40,,3,,0.0064,26,,success
+3,3,0,most_digit,40,,3,,0.0056,27,,success
+1,1,0,most_digit,38,,3,,0.0111,28,,success
+2,1,0,most_digit,40,,3,,0.0054,29,,success
+2,2,0,most_digit,40,,3,,0.0091,30,,success
+3,3,0,most_digit,40,,3,,0.0086,31,,success
+4,4,2,most_digit,38,,3,,0.0051,32,,success
+1,1,0,most_digit,40,,3,,0.01,33,,success
+3,2,0,most_digit,40,,3,,0.0058,34,,success
+2,2,1,most_digit,40,,3,,0.0092,35,,success
+1,1,0,most_digit,40,,3,,0.0066,36,,success
+4,4,0,most_digit,40,,3,,0.0089,37,,success
+1,1,0,most_digit,40,,3,,0.0116,38,,success
+4,4,0,most_digit,40,,3,,0.0065,39,,success
+2,2,0,most_digit,40,,3,,0.0053,40,,success
+2,1,0,most_digit,38,,3,,0.0061,41,,success
+2,2,0,most_digit,40,,3,,0.0104,42,,success
+1,1,0,most_digit,40,,3,,0.0087,43,,success
+2,2,1,most_digit,38,,3,,0.0059,44,,success
+3,3,0,most_digit,40,,3,,0.0055,45,,success
+4,4,0,most_digit,40,,3,,0.0081,46,,success
+4,4,0,most_digit,40,,3,,0.0064,47,,success
+4,4,0,most_digit,40,,3,,0.0064,48,,success
+4,4,0,most_digit,40,,3,,0.0084,49,,success
+3,3,0,most_digit,40,,3,,0.0071,50,,success
+2,2,0,most_digit,40,,3,,0.0089,51,,success
+2,2,0,most_digit,40,,3,,0.0077,52,,success
+3,2,0,most_digit,36,,3,,0.0044,53,,success
+3,3,0,most_digit,38,,3,,0.0058,54,,success
+5,5,0,most_digit,40,,3,,0.0069,55,,success
+4,4,0,most_digit,40,,3,,0.0102,56,,success
+5,5,0,most_digit,40,,3,,0.0069,57,,success
+0,0,0,most_digit,40,,3,,0.0069,58,,success
+5,5,0,most_digit,40,,3,,0.0055,59,,success
+1,1,0,most_digit,40,,3,,0.0084,60,,success
+3,3,1,most_digit,40,,3,,0.0054,61,,success
+5,5,1,most_digit,40,,3,,0.009,62,,success
+4,4,0,most_digit,38,,3,,0.006,63,,success
+6,6,0,most_digit,40,,3,,0.0065,64,,success
+0,0,0,most_digit,40,,3,,0.0056,65,,success
+4,4,0,most_digit,40,,3,,0.0067,66,,success
+4,3,0,most_digit,34,,3,,0.0069,67,,success
+1,1,0,most_digit,40,,3,,0.0055,68,,success
+6,5,1,most_digit,40,,3,,0.0083,69,,success
+3,3,0,most_digit,32,,3,,0.005,70,,success
+0,0,0,most_digit,40,,3,,0.0068,71,,success
+3,3,0,most_digit,40,,3,,0.0063,72,,success
+2,2,0,most_digit,40,,3,,0.0071,73,,success
+5,5,0,most_digit,40,,3,,0.0084,74,,success
+3,3,1,most_digit,40,,3,,0.0071,75,,success
+3,3,0,most_digit,40,,3,,0.0061,76,,success
+4,4,1,most_digit,40,,3,,0.0058,77,,success
+2,2,1,most_digit,38,,3,,0.0054,78,,success
+6,6,0,most_digit,40,,3,,0.0079,79,,success
+6,6,0,most_digit,36,,3,,0.0073,80,,success
+2,2,0,most_digit,40,,3,,0.0069,81,,success
+3,3,0,most_digit,40,,3,,0.0077,82,,success
+4,4,0,most_digit,40,,3,,0.0104,83,,success
+4,4,0,most_digit,40,,3,,0.0077,84,,success
+3,2,0,most_digit,38,,3,,0.0051,85,,success
+4,4,0,most_digit,38,,3,,0.0054,86,,success
+3,3,0,most_digit,38,,3,,0.0058,87,,success
+4,2,0,most_digit,40,,3,,0.0049,88,,success
+5,2,0,most_digit,40,,3,,0.0061,89,,success
+1,1,0,most_digit,40,,3,,0.0063,90,,success
+3,3,0,most_digit,38,,3,,0.006,91,,success
+3,3,0,most_digit,40,,3,,0.0068,92,,success
+4,3,0,most_digit,40,,3,,0.0049,93,,success
+5,4,0,most_digit,40,,3,,0.0061,94,,success
+3,3,0,most_digit,40,,3,,0.007,95,,success
+2,2,0,most_digit,40,,3,,0.007,96,,success
+0,0,0,most_digit,38,,3,,0.0051,97,,success
+4,4,0,most_digit,40,,3,,0.0065,98,,success
+1,1,0,most_digit,38,,3,,0.0061,99,,success
+4,3,1,most_digit,40,,4,,0.0073,0,,success
+3,3,2,most_digit,40,,4,,0.0061,1,,success
+4,4,0,most_digit,36,,4,,0.0054,2,,success
+3,2,0,most_digit,40,,4,,0.0065,3,,success
+6,6,0,most_digit,40,,4,,0.006,4,,success
+3,3,0,most_digit,40,,4,,0.0089,5,,success
+1,1,0,most_digit,40,,4,,0.0077,6,,success
+4,4,0,most_digit,40,,4,,0.0065,7,,success
+1,1,0,most_digit,40,,4,,0.0094,8,,success
+3,3,0,most_digit,38,,4,,0.0074,9,,success
+3,3,0,most_digit,40,,4,,0.0081,10,,success
+6,6,0,most_digit,40,,4,,0.0055,11,,success
+8,8,1,most_digit,40,,4,,0.0068,12,,success
+6,6,0,most_digit,40,,4,,0.007,13,,success
+5,5,0,most_digit,40,,4,,0.0065,14,,success
+2,2,1,most_digit,40,,4,,0.0094,15,,success
+3,3,1,most_digit,40,,4,,0.0059,16,,success
+4,4,1,most_digit,38,,4,,0.0042,17,,success
+1,1,0,most_digit,38,,4,,0.0058,18,,success
+5,5,0,most_digit,38,,4,,0.005,19,,success
+2,2,2,most_digit,40,,4,,0.0065,20,,success
+0,0,0,most_digit,40,,4,,0.0069,21,,success
+3,3,1,most_digit,40,,4,,0.0115,22,,success
+5,4,1,most_digit,40,,4,,0.0043,23,,success
+2,2,1,most_digit,40,,4,,0.0058,24,,success
+3,2,1,most_digit,40,,4,,0.0064,25,,success
+3,2,1,most_digit,40,,4,,0.0064,26,,success
+4,4,0,most_digit,40,,4,,0.0056,27,,success
+5,4,2,most_digit,38,,4,,0.0112,28,,success
+2,2,1,most_digit,40,,4,,0.0054,29,,success
+4,4,1,most_digit,40,,4,,0.0092,30,,success
+4,4,0,most_digit,40,,4,,0.0087,31,,success
+3,3,1,most_digit,38,,4,,0.0051,32,,success
+5,5,1,most_digit,40,,4,,0.01,33,,success
+6,6,0,most_digit,40,,4,,0.0059,34,,success
+2,2,0,most_digit,40,,4,,0.0093,35,,success
+3,3,0,most_digit,40,,4,,0.0066,36,,success
+2,2,1,most_digit,40,,4,,0.0088,37,,success
+4,4,0,most_digit,40,,4,,0.0121,38,,success
+3,2,0,most_digit,40,,4,,0.0065,39,,success
+1,1,0,most_digit,40,,4,,0.0055,40,,success
+3,3,1,most_digit,38,,4,,0.006,41,,success
+4,4,0,most_digit,40,,4,,0.0104,42,,success
+7,7,0,most_digit,40,,4,,0.0085,43,,success
+4,4,1,most_digit,38,,4,,0.0058,44,,success
+2,2,0,most_digit,40,,4,,0.0057,45,,success
+6,6,0,most_digit,40,,4,,0.008,46,,success
+5,5,2,most_digit,40,,4,,0.0064,47,,success
+0,0,0,most_digit,40,,4,,0.0063,48,,success
+1,1,0,most_digit,40,,4,,0.0085,49,,success
+5,5,1,most_digit,40,,4,,0.0072,50,,success
+3,3,1,most_digit,40,,4,,0.0091,51,,success
+3,3,1,most_digit,40,,4,,0.0077,52,,success
+5,4,1,most_digit,36,,4,,0.0045,53,,success
+3,3,0,most_digit,38,,4,,0.0059,54,,success
+6,6,1,most_digit,40,,4,,0.0069,55,,success
+3,2,0,most_digit,40,,4,,0.0107,56,,success
+6,6,1,most_digit,40,,4,,0.007,57,,success
+5,5,0,most_digit,40,,4,,0.007,58,,success
+1,1,0,most_digit,40,,4,,0.0056,59,,success
+5,5,0,most_digit,40,,4,,0.0084,60,,success
+4,4,0,most_digit,40,,4,,0.0055,61,,success
+2,2,0,most_digit,40,,4,,0.0091,62,,success
+2,2,1,most_digit,38,,4,,0.0059,63,,success
+2,2,0,most_digit,40,,4,,0.0065,64,,success
+5,4,1,most_digit,40,,4,,0.0057,65,,success
+4,3,0,most_digit,40,,4,,0.0067,66,,success
+1,1,0,most_digit,34,,4,,0.0069,67,,success
+4,4,0,most_digit,40,,4,,0.0055,68,,success
+0,0,0,most_digit,40,,4,,0.0085,69,,success
+5,5,0,most_digit,32,,4,,0.0051,70,,success
+4,3,2,most_digit,40,,4,,0.0069,71,,success
+1,1,0,most_digit,40,,4,,0.0064,72,,success
+2,1,0,most_digit,40,,4,,0.0072,73,,success
+2,2,0,most_digit,40,,4,,0.0084,74,,success
+3,3,2,most_digit,40,,4,,0.0072,75,,success
+4,4,1,most_digit,40,,4,,0.0061,76,,success
+3,2,0,most_digit,40,,4,,0.0059,77,,success
+0,0,0,most_digit,38,,4,,0.0054,78,,success
+1,1,0,most_digit,40,,4,,0.008,79,,success
+3,3,0,most_digit,36,,4,,0.0073,80,,success
+1,1,0,most_digit,40,,4,,0.007,81,,success
+6,6,1,most_digit,40,,4,,0.0078,82,,success
+4,4,0,most_digit,40,,4,,0.0105,83,,success
+6,6,1,most_digit,40,,4,,0.0076,84,,success
+6,5,0,most_digit,38,,4,,0.0051,85,,success
+2,2,0,most_digit,38,,4,,0.0055,86,,success
+4,4,0,most_digit,38,,4,,0.0058,87,,success
+2,2,0,most_digit,40,,4,,0.0048,88,,success
+4,4,0,most_digit,40,,4,,0.006,89,,success
+1,1,0,most_digit,40,,4,,0.0062,90,,success
+1,1,0,most_digit,38,,4,,0.0061,91,,success
+7,7,1,most_digit,40,,4,,0.0068,92,,success
+1,1,0,most_digit,40,,4,,0.0049,93,,success
+4,3,0,most_digit,40,,4,,0.0061,94,,success
+2,2,0,most_digit,40,,4,,0.0072,95,,success
+2,2,1,most_digit,40,,4,,0.0072,96,,success
+5,5,1,most_digit,38,,4,,0.0052,97,,success
+6,6,1,most_digit,40,,4,,0.0066,98,,success
+4,4,1,most_digit,38,,4,,0.0063,99,,success
+2,2,1,most_digit,40,,5,,0.0072,0,,success
+4,4,2,most_digit,40,,5,,0.006,1,,success
+4,4,1,most_digit,36,,5,,0.0052,2,,success
+6,6,3,most_digit,40,,5,,0.0066,3,,success
+3,3,2,most_digit,40,,5,,0.0058,4,,success
+3,3,1,most_digit,40,,5,,0.0089,5,,success
+3,3,2,most_digit,40,,5,,0.0076,6,,success
+3,3,2,most_digit,40,,5,,0.0066,7,,success
+2,2,1,most_digit,40,,5,,0.0094,8,,success
+3,3,2,most_digit,38,,5,,0.0075,9,,success
+2,2,1,most_digit,40,,5,,0.008,10,,success
+1,1,0,most_digit,40,,5,,0.0056,11,,success
+0,0,0,most_digit,40,,5,,0.0068,12,,success
+3,3,2,most_digit,40,,5,,0.007,13,,success
+1,1,0,most_digit,40,,5,,0.0065,14,,success
+2,2,2,most_digit,40,,5,,0.0095,15,,success
+2,2,0,most_digit,40,,5,,0.0059,16,,success
+3,3,1,most_digit,11,,5,,0.0013,17,,failure: wrong digit
+1,1,1,most_digit,38,,5,,0.0057,18,,success
+0,0,0,most_digit,38,,5,,0.0049,19,,success
+6,6,4,most_digit,40,,5,,0.0065,20,,success
+6,5,1,most_digit,40,,5,,0.0069,21,,success
+2,2,1,most_digit,40,,5,,0.0114,22,,success
+5,5,4,most_digit,40,,5,,0.0043,23,,success
+2,2,1,most_digit,40,,5,,0.0058,24,,success
+2,2,1,most_digit,40,,5,,0.0062,25,,success
+3,2,3,most_digit,40,,5,,0.0065,26,,success
+3,3,1,most_digit,40,,5,,0.0057,27,,success
+3,2,1,most_digit,38,,5,,0.0112,28,,success
+4,4,4,most_digit,40,,5,,0.0055,29,,success
+1,1,0,most_digit,40,,5,,0.009,30,,success
+4,4,1,most_digit,40,,5,,0.0087,31,,success
+3,3,1,most_digit,38,,5,,0.0051,32,,success
+1,1,0,most_digit,40,,5,,0.0102,33,,success
+2,2,0,most_digit,40,,5,,0.006,34,,success
+3,3,3,most_digit,40,,5,,0.0092,35,,success
+4,4,1,most_digit,40,,5,,0.0066,36,,success
+2,2,1,most_digit,40,,5,,0.0089,37,,success
+5,4,2,most_digit,40,,5,,0.0116,38,,success
+3,3,2,most_digit,40,,5,,0.0067,39,,success
+4,4,4,most_digit,40,,5,,0.0054,40,,success
+4,4,2,most_digit,38,,5,,0.0061,41,,success
+1,1,1,most_digit,40,,5,,0.0105,42,,success
+2,2,0,most_digit,40,,5,,0.0086,43,,success
+3,3,1,most_digit,38,,5,,0.0059,44,,success
+3,3,2,most_digit,40,,5,,0.0055,45,,success
+1,1,0,most_digit,40,,5,,0.0082,46,,success
+2,2,2,most_digit,40,,5,,0.0064,47,,success
+3,3,1,most_digit,40,,5,,0.0067,48,,success
+5,5,1,most_digit,40,,5,,0.0085,49,,success
+3,3,1,most_digit,40,,5,,0.0072,50,,success
+3,2,2,most_digit,40,,5,,0.009,51,,success
+2,2,1,most_digit,40,,5,,0.0078,52,,success
+5,4,1,most_digit,36,,5,,0.0045,53,,success
+2,2,1,most_digit,38,,5,,0.0061,54,,success
+2,2,1,most_digit,40,,5,,0.0069,55,,success
+3,3,3,most_digit,40,,5,,0.0103,56,,success
+4,4,2,most_digit,40,,5,,0.007,57,,success
+1,1,0,most_digit,40,,5,,0.0071,58,,success
+2,2,1,most_digit,40,,5,,0.0056,59,,success
+4,4,2,most_digit,40,,5,,0.0087,60,,success
+2,2,1,most_digit,40,,5,,0.0055,61,,success
+4,4,4,most_digit,40,,5,,0.0091,62,,success
+1,1,0,most_digit,38,,5,,0.006,63,,success
+3,3,2,most_digit,40,,5,,0.0065,64,,success
+2,1,0,most_digit,40,,5,,0.0058,65,,success
+4,2,3,most_digit,40,,5,,0.0068,66,,success
+3,2,0,most_digit,21,,5,,0.0035,67,,failure: wrong digit
+3,3,0,most_digit,40,,5,,0.0057,68,,success
+4,4,2,most_digit,40,,5,,0.0083,69,,success
+4,4,3,most_digit,32,,5,,0.0051,70,,success
+4,4,2,most_digit,40,,5,,0.0069,71,,success
+2,2,2,most_digit,40,,5,,0.0064,72,,success
+0,0,0,most_digit,40,,5,,0.0071,73,,success
+2,2,1,most_digit,40,,5,,0.0086,74,,success
+4,4,2,most_digit,40,,5,,0.0071,75,,success
+1,1,1,most_digit,40,,5,,0.0062,76,,success
+2,2,0,most_digit,40,,5,,0.0058,77,,success
+5,5,0,most_digit,38,,5,,0.0055,78,,success
+4,4,0,most_digit,40,,5,,0.0079,79,,success
+4,4,3,most_digit,36,,5,,0.0074,80,,success
+7,5,4,most_digit,40,,5,,0.007,81,,success
+3,3,3,most_digit,40,,5,,0.0078,82,,success
+4,4,2,most_digit,40,,5,,0.0104,83,,success
+3,3,2,most_digit,40,,5,,0.0076,84,,success
+4,4,2,most_digit,38,,5,,0.0051,85,,success
+1,1,1,most_digit,38,,5,,0.0053,86,,success
+3,3,1,most_digit,38,,5,,0.0057,87,,success
+2,2,1,most_digit,40,,5,,0.0048,88,,success
+3,3,0,most_digit,40,,5,,0.006,89,,success
+3,3,2,most_digit,40,,5,,0.0062,90,,success
+2,2,1,most_digit,38,,5,,0.0059,91,,success
+2,2,0,most_digit,40,,5,,0.0068,92,,success
+1,1,0,most_digit,40,,5,,0.0048,93,,success
+2,2,2,most_digit,40,,5,,0.0061,94,,success
+1,1,1,most_digit,40,,5,,0.0067,95,,success
+2,2,0,most_digit,40,,5,,0.007,96,,success
+2,2,1,most_digit,38,,5,,0.0051,97,,success
+1,1,1,most_digit,40,,5,,0.0065,98,,success
+3,2,2,most_digit,38,,5,,0.0061,99,,success
+1,1,1,most_digit,40,,6,,0.0072,0,,success
+2,2,1,most_digit,40,,6,,0.006,1,,success
+1,1,1,most_digit,36,,6,,0.0054,2,,success
+2,2,2,most_digit,40,,6,,0.0065,3,,success
+3,3,3,most_digit,40,,6,,0.006,4,,success
+4,4,1,most_digit,40,,6,,0.009,5,,success
+1,0,1,most_digit,40,,6,,0.0077,6,,success
+3,3,2,most_digit,40,,6,,0.0065,7,,success
+4,4,2,most_digit,40,,6,,0.0094,8,,success
+3,3,3,most_digit,38,,6,,0.0074,9,,success
+3,3,2,most_digit,40,,6,,0.008,10,,success
+1,1,1,most_digit,40,,6,,0.0055,11,,success
+4,4,2,most_digit,40,,6,,0.0067,12,,success
+3,3,2,most_digit,40,,6,,0.0069,13,,success
+6,6,5,most_digit,40,,6,,0.0064,14,,success
+4,4,4,most_digit,40,,6,,0.0094,15,,success
+0,0,0,most_digit,40,,6,,0.0059,16,,success
+1,1,0,most_digit,38,,6,,0.0042,17,,success
+6,6,4,most_digit,38,,6,,0.0058,18,,success
+3,3,2,most_digit,38,,6,,0.005,19,,success
+4,4,1,most_digit,40,,6,,0.0066,20,,success
+3,3,2,most_digit,40,,6,,0.007,21,,success
+4,4,2,most_digit,40,,6,,0.0115,22,,success
+1,1,1,most_digit,40,,6,,0.0043,23,,success
+2,2,1,most_digit,40,,6,,0.0058,24,,success
+2,2,2,most_digit,40,,6,,0.0061,25,,success
+4,4,2,most_digit,40,,6,,0.0064,26,,success
+2,2,1,most_digit,40,,6,,0.0057,27,,success
+4,4,3,most_digit,38,,6,,0.0114,28,,success
+4,2,1,most_digit,40,,6,,0.0056,29,,success
+3,3,3,most_digit,40,,6,,0.0091,30,,success
+4,4,3,most_digit,40,,6,,0.0086,31,,success
+1,1,0,most_digit,38,,6,,0.0051,32,,success
+5,5,4,most_digit,40,,6,,0.01,33,,success
+1,1,0,most_digit,40,,6,,0.0059,34,,success
+1,1,1,most_digit,40,,6,,0.0092,35,,success
+3,3,1,most_digit,40,,6,,0.0067,36,,success
+4,4,2,most_digit,40,,6,,0.0089,37,,success
+3,2,1,most_digit,40,,6,,0.0117,38,,success
+2,2,2,most_digit,40,,6,,0.0066,39,,success
+5,5,1,most_digit,40,,6,,0.0053,40,,success
+3,3,2,most_digit,38,,6,,0.006,41,,success
+4,4,3,most_digit,40,,6,,0.0103,42,,success
+1,1,1,most_digit,40,,6,,0.0085,43,,success
+3,3,0,most_digit,38,,6,,0.0058,44,,success
+3,3,3,most_digit,40,,6,,0.0056,45,,success
+5,4,3,most_digit,40,,6,,0.008,46,,success
+0,0,0,most_digit,40,,6,,0.0064,47,,success
+6,6,1,most_digit,40,,6,,0.0064,48,,success
+2,2,0,most_digit,40,,6,,0.0085,49,,success
+4,4,2,most_digit,40,,6,,0.0073,50,,success
+1,1,1,most_digit,40,,6,,0.0092,51,,success
+3,3,3,most_digit,40,,6,,0.0079,52,,success
+4,3,2,most_digit,36,,6,,0.0045,53,,success
+0,0,0,most_digit,38,,6,,0.006,54,,success
+4,4,3,most_digit,40,,6,,0.007,55,,success
+3,1,1,most_digit,40,,6,,0.0103,56,,success
+2,2,0,most_digit,40,,6,,0.007,57,,success
+0,0,0,most_digit,40,,6,,0.007,58,,success
+3,3,3,most_digit,40,,6,,0.0056,59,,success
+4,4,2,most_digit,40,,6,,0.0084,60,,success
+1,1,0,most_digit,40,,6,,0.0055,61,,success
+0,0,0,most_digit,40,,6,,0.0089,62,,success
+3,3,1,most_digit,38,,6,,0.0059,63,,success
+3,3,0,most_digit,40,,6,,0.0066,64,,success
+2,1,1,most_digit,40,,6,,0.0057,65,,success
+3,3,1,most_digit,40,,6,,0.0067,66,,success
+1,1,0,most_digit,34,,6,,0.0069,67,,success
+5,5,4,most_digit,40,,6,,0.0055,68,,success
+2,2,0,most_digit,40,,6,,0.0083,69,,success
+2,2,1,most_digit,32,,6,,0.0051,70,,success
+5,5,2,most_digit,40,,6,,0.0069,71,,success
+3,3,1,most_digit,40,,6,,0.0063,72,,success
+5,5,3,most_digit,40,,6,,0.0071,73,,success
+3,3,3,most_digit,40,,6,,0.0085,74,,success
+2,2,0,most_digit,40,,6,,0.0071,75,,success
+4,4,1,most_digit,40,,6,,0.0061,76,,success
+4,4,3,most_digit,40,,6,,0.0058,77,,success
+4,4,1,most_digit,38,,6,,0.0055,78,,success
+2,2,0,most_digit,40,,6,,0.008,79,,success
+0,0,0,most_digit,36,,6,,0.0075,80,,success
+1,1,1,most_digit,40,,6,,0.0071,81,,success
+0,0,0,most_digit,40,,6,,0.0079,82,,success
+2,2,0,most_digit,40,,6,,0.0105,83,,success
+2,2,2,most_digit,40,,6,,0.0077,84,,success
+3,3,2,most_digit,38,,6,,0.0051,85,,success
+4,4,1,most_digit,38,,6,,0.0054,86,,success
+4,4,4,most_digit,38,,6,,0.0058,87,,success
+5,4,3,most_digit,40,,6,,0.0047,88,,success
+2,2,2,most_digit,40,,6,,0.006,89,,success
+1,1,0,most_digit,40,,6,,0.0062,90,,success
+2,2,0,most_digit,38,,6,,0.0059,91,,success
+3,3,3,most_digit,40,,6,,0.0068,92,,success
+9,7,3,most_digit,40,,6,,0.0048,93,,success
+0,0,0,most_digit,40,,6,,0.006,94,,success
+4,4,2,most_digit,40,,6,,0.0066,95,,success
+1,1,1,most_digit,40,,6,,0.0069,96,,success
+4,4,1,most_digit,38,,6,,0.0051,97,,success
+2,2,1,most_digit,40,,6,,0.0064,98,,success
+3,3,2,most_digit,38,,6,,0.0061,99,,success
+3,3,0,most_digit,40,,7,,0.0072,0,,success
+1,1,0,most_digit,40,,7,,0.006,1,,success
+4,4,0,most_digit,36,,7,,0.0053,2,,success
+6,6,0,most_digit,40,,7,,0.0064,3,,success
+3,3,0,most_digit,40,,7,,0.0058,4,,success
+1,1,0,most_digit,40,,7,,0.009,5,,success
+6,6,0,most_digit,40,,7,,0.0077,6,,success
+4,4,0,most_digit,40,,7,,0.0065,7,,success
+3,3,0,most_digit,40,,7,,0.0094,8,,success
+1,1,0,most_digit,38,,7,,0.0074,9,,success
+5,5,0,most_digit,40,,7,,0.0081,10,,success
+5,5,0,most_digit,40,,7,,0.0055,11,,success
+0,0,0,most_digit,40,,7,,0.0068,12,,success
+4,4,0,most_digit,40,,7,,0.007,13,,success
+4,4,0,most_digit,40,,7,,0.0065,14,,success
+5,4,0,most_digit,40,,7,,0.0095,15,,success
+5,5,0,most_digit,40,,7,,0.006,16,,success
+3,2,0,most_digit,38,,7,,0.0042,17,,success
+3,3,0,most_digit,38,,7,,0.0058,18,,success
+4,3,0,most_digit,38,,7,,0.005,19,,success
+2,2,0,most_digit,40,,7,,0.0065,20,,success
+2,2,0,most_digit,40,,7,,0.007,21,,success
+2,2,0,most_digit,40,,7,,0.0115,22,,success
+3,1,0,most_digit,40,,7,,0.0043,23,,success
+1,1,0,most_digit,40,,7,,0.0059,24,,success
+3,2,0,most_digit,40,,7,,0.0062,25,,success
+5,5,0,most_digit,40,,7,,0.0065,26,,success
+1,1,0,most_digit,40,,7,,0.0056,27,,success
+3,3,0,most_digit,38,,7,,0.0113,28,,success
+5,5,0,most_digit,40,,7,,0.0054,29,,success
+6,6,0,most_digit,40,,7,,0.009,30,,success
+2,2,0,most_digit,40,,7,,0.0086,31,,success
+4,4,0,most_digit,38,,7,,0.005,32,,success
+7,7,0,most_digit,40,,7,,0.01,33,,success
+0,0,0,most_digit,40,,7,,0.0058,34,,success
+7,7,0,most_digit,40,,7,,0.0091,35,,success
+1,1,0,most_digit,40,,7,,0.0066,36,,success
+8,8,0,most_digit,40,,7,,0.0088,37,,success
+3,3,0,most_digit,40,,7,,0.0114,38,,success
+3,3,0,most_digit,40,,7,,0.0064,39,,success
+5,5,0,most_digit,40,,7,,0.0052,40,,success
+1,1,0,most_digit,38,,7,,0.006,41,,success
+0,0,0,most_digit,40,,7,,0.0103,42,,success
+3,3,0,most_digit,40,,7,,0.0085,43,,success
+5,5,0,most_digit,38,,7,,0.0058,44,,success
+3,3,0,most_digit,40,,7,,0.0055,45,,success
+2,2,0,most_digit,40,,7,,0.0081,46,,success
+4,4,0,most_digit,40,,7,,0.0063,47,,success
+4,4,0,most_digit,40,,7,,0.0064,48,,success
+2,2,0,most_digit,40,,7,,0.0084,49,,success
+5,5,0,most_digit,40,,7,,0.0072,50,,success
+2,2,0,most_digit,40,,7,,0.009,51,,success
+8,5,0,most_digit,40,,7,,0.0078,52,,success
+3,2,0,most_digit,36,,7,,0.0045,53,,success
+5,5,0,most_digit,38,,7,,0.0059,54,,success
+2,2,0,most_digit,40,,7,,0.0071,55,,success
+2,1,0,most_digit,40,,7,,0.0105,56,,success
+2,2,0,most_digit,40,,7,,0.007,57,,success
+4,4,0,most_digit,40,,7,,0.007,58,,success
+4,4,0,most_digit,40,,7,,0.0056,59,,success
+5,5,0,most_digit,40,,7,,0.0086,60,,success
+5,5,0,most_digit,40,,7,,0.0056,61,,success
+3,3,0,most_digit,40,,7,,0.0092,62,,success
+6,6,0,most_digit,38,,7,,0.006,63,,success
+1,1,0,most_digit,40,,7,,0.0067,64,,success
+1,1,0,most_digit,40,,7,,0.0058,65,,success
+2,1,0,most_digit,40,,7,,0.0069,66,,success
+4,4,0,most_digit,34,,7,,0.007,67,,success
+3,2,0,most_digit,40,,7,,0.0057,68,,success
+3,3,0,most_digit,40,,7,,0.0085,69,,success
+2,2,0,most_digit,32,,7,,0.0052,70,,success
+2,2,0,most_digit,40,,7,,0.007,71,,success
+2,1,0,most_digit,40,,7,,0.0064,72,,success
+3,3,0,most_digit,40,,7,,0.0072,73,,success
+3,3,0,most_digit,40,,7,,0.0085,74,,success
+5,5,0,most_digit,40,,7,,0.0072,75,,success
+6,6,0,most_digit,40,,7,,0.0063,76,,success
+2,2,0,most_digit,40,,7,,0.0059,77,,success
+1,1,0,most_digit,38,,7,,0.0056,78,,success
+4,4,0,most_digit,40,,7,,0.0081,79,,success
+3,3,0,most_digit,36,,7,,0.0075,80,,success
+1,1,0,most_digit,40,,7,,0.0071,81,,success
+4,4,0,most_digit,40,,7,,0.0079,82,,success
+4,4,0,most_digit,40,,7,,0.0106,83,,success
+0,0,0,most_digit,40,,7,,0.0078,84,,success
+3,3,0,most_digit,38,,7,,0.0051,85,,success
+3,2,0,most_digit,38,,7,,0.0055,86,,success
+2,2,0,most_digit,38,,7,,0.0059,87,,success
+5,5,0,most_digit,40,,7,,0.0049,88,,success
+6,6,0,most_digit,40,,7,,0.0061,89,,success
+3,2,0,most_digit,40,,7,,0.0062,90,,success
+4,4,0,most_digit,38,,7,,0.006,91,,success
+1,1,0,most_digit,40,,7,,0.0068,92,,success
+5,4,0,most_digit,40,,7,,0.0049,93,,success
+3,3,0,most_digit,40,,7,,0.0061,94,,success
+3,3,0,most_digit,40,,7,,0.0068,95,,success
+2,2,0,most_digit,40,,7,,0.0071,96,,success
+5,5,0,most_digit,38,,7,,0.0052,97,,success
+7,7,0,most_digit,40,,7,,0.0065,98,,success
+4,3,0,most_digit,38,,7,,0.0061,99,,success
+4,4,0,most_digit,40,,8,,0.0073,0,,success
+4,2,0,most_digit,40,,8,,0.006,1,,success
+1,1,0,most_digit,36,,8,,0.0053,2,,success
+2,2,0,most_digit,40,,8,,0.0066,3,,success
+2,2,0,most_digit,40,,8,,0.006,4,,success
+2,2,0,most_digit,40,,8,,0.0089,5,,success
+6,6,0,most_digit,40,,8,,0.0076,6,,success
+2,2,0,most_digit,40,,8,,0.0066,7,,success
+2,1,0,most_digit,40,,8,,0.0095,8,,success
+7,6,0,most_digit,38,,8,,0.0074,9,,success
+4,4,0,most_digit,40,,8,,0.0082,10,,success
+2,2,0,most_digit,40,,8,,0.0055,11,,success
+5,5,0,most_digit,40,,8,,0.0069,12,,success
+0,0,0,most_digit,40,,8,,0.007,13,,success
+1,1,0,most_digit,40,,8,,0.0065,14,,success
+0,0,0,most_digit,40,,8,,0.0095,15,,success
+5,5,0,most_digit,40,,8,,0.006,16,,success
+5,5,0,most_digit,38,,8,,0.0043,17,,success
+1,1,0,most_digit,38,,8,,0.0059,18,,success
+4,3,0,most_digit,38,,8,,0.0051,19,,success
+1,1,0,most_digit,40,,8,,0.0066,20,,success
+3,2,0,most_digit,40,,8,,0.007,21,,success
+3,3,0,most_digit,40,,8,,0.0113,22,,success
+4,4,0,most_digit,40,,8,,0.0042,23,,success
+5,5,0,most_digit,40,,8,,0.0058,24,,success
+3,3,0,most_digit,40,,8,,0.0061,25,,success
+2,1,0,most_digit,40,,8,,0.0064,26,,success
+3,3,0,most_digit,40,,8,,0.0057,27,,success
+5,4,0,most_digit,38,,8,,0.0112,28,,success
+2,1,0,most_digit,40,,8,,0.0055,29,,success
+1,0,0,most_digit,40,,8,,0.0092,30,,success
+2,2,0,most_digit,40,,8,,0.0088,31,,success
+3,3,0,most_digit,38,,8,,0.0052,32,,success
+2,2,0,most_digit,40,,8,,0.0102,33,,success
+7,7,0,most_digit,40,,8,,0.006,34,,success
+4,4,0,most_digit,40,,8,,0.0093,35,,success
+2,2,0,most_digit,40,,8,,0.0067,36,,success
+3,3,0,most_digit,40,,8,,0.009,37,,success
+1,0,0,most_digit,40,,8,,0.0117,38,,success
+2,2,0,most_digit,40,,8,,0.0066,39,,success
+2,2,0,most_digit,40,,8,,0.0054,40,,success
+3,3,0,most_digit,38,,8,,0.0061,41,,success
+3,3,0,most_digit,40,,8,,0.0104,42,,success
+3,3,0,most_digit,40,,8,,0.0087,43,,success
+2,2,0,most_digit,38,,8,,0.0059,44,,success
+4,4,0,most_digit,40,,8,,0.0056,45,,success
+3,3,0,most_digit,40,,8,,0.0082,46,,success
+0,0,0,most_digit,40,,8,,0.0064,47,,success
+1,1,0,most_digit,40,,8,,0.0064,48,,success
+4,4,0,most_digit,40,,8,,0.0083,49,,success
+2,2,0,most_digit,40,,8,,0.0072,50,,success
+3,3,0,most_digit,40,,8,,0.009,51,,success
+4,4,0,most_digit,40,,8,,0.0077,52,,success
+1,1,0,most_digit,36,,8,,0.0044,53,,success
+3,3,0,most_digit,38,,8,,0.0059,54,,success
+2,2,0,most_digit,40,,8,,0.0071,55,,success
+1,1,0,most_digit,40,,8,,0.0105,56,,success
+2,2,0,most_digit,40,,8,,0.0071,57,,success
+0,0,0,most_digit,40,,8,,0.0071,58,,success
+1,1,0,most_digit,40,,8,,0.0056,59,,success
+2,2,0,most_digit,40,,8,,0.0086,60,,success
+3,3,0,most_digit,40,,8,,0.0055,61,,success
+5,5,0,most_digit,40,,8,,0.009,62,,success
+4,4,0,most_digit,38,,8,,0.006,63,,success
+1,1,0,most_digit,40,,8,,0.0067,64,,success
+6,5,0,most_digit,40,,8,,0.0058,65,,success
+4,4,0,most_digit,40,,8,,0.0068,66,,success
+7,7,0,most_digit,34,,8,,0.0069,67,,success
+4,4,0,most_digit,40,,8,,0.0055,68,,success
+1,0,0,most_digit,40,,8,,0.0083,69,,success
+2,1,0,most_digit,32,,8,,0.0052,70,,success
+2,2,0,most_digit,40,,8,,0.007,71,,success
+3,3,0,most_digit,40,,8,,0.0065,72,,success
+2,2,0,most_digit,40,,8,,0.0073,73,,success
+2,2,0,most_digit,40,,8,,0.0086,74,,success
+2,2,0,most_digit,40,,8,,0.0073,75,,success
+3,3,0,most_digit,40,,8,,0.0061,76,,success
+5,5,0,most_digit,40,,8,,0.0058,77,,success
+4,4,0,most_digit,38,,8,,0.0054,78,,success
+3,3,0,most_digit,40,,8,,0.008,79,,success
+1,1,0,most_digit,36,,8,,0.0073,80,,success
+3,2,0,most_digit,40,,8,,0.007,81,,success
+1,1,0,most_digit,40,,8,,0.0077,82,,success
+4,4,0,most_digit,40,,8,,0.0104,83,,success
+2,2,0,most_digit,40,,8,,0.0078,84,,success
+1,1,0,most_digit,38,,8,,0.0052,85,,success
+1,0,0,most_digit,38,,8,,0.0054,86,,success
+4,4,0,most_digit,38,,8,,0.0059,87,,success
+2,2,0,most_digit,40,,8,,0.0049,88,,success
+1,0,0,most_digit,40,,8,,0.0061,89,,success
+1,1,0,most_digit,40,,8,,0.0063,90,,success
+3,3,0,most_digit,38,,8,,0.0061,91,,success
+3,3,0,most_digit,40,,8,,0.0069,92,,success
+1,1,0,most_digit,40,,8,,0.0049,93,,success
+5,4,0,most_digit,40,,8,,0.0061,94,,success
+5,5,0,most_digit,40,,8,,0.0068,95,,success
+5,5,0,most_digit,40,,8,,0.0071,96,,success
+2,2,0,most_digit,38,,8,,0.0051,97,,success
+5,5,0,most_digit,40,,8,,0.0066,98,,success
+2,2,0,most_digit,38,,8,,0.0062,99,,success
+1,1,0,most_digit,13,,9,,0.002,0,,failure: wrong digit
+3,3,3,most_digit,40,,9,,0.0061,1,,success
+3,3,0,most_digit,5,,9,,0.0002,2,,failure: wrong digit
+0,0,0,most_digit,5,,9,,0.0002,3,,failure: wrong digit
+0,0,0,most_digit,11,,9,,0.001,4,,failure: wrong digit
+4,4,3,most_digit,23,,9,,0.0057,5,,failure: wrong digit
+1,1,0,most_digit,3,,9,,0.0002,6,,failure: wrong digit
+3,3,0,most_digit,19,,9,,0.0021,7,,failure: wrong digit
+5,5,5,most_digit,40,,9,,0.0093,8,,success
+1,1,1,most_digit,3,,9,,0.0002,9,,failure: wrong digit
+2,2,0,most_digit,3,,9,,0.0002,10,,failure: wrong digit
+1,1,0,most_digit,8,,9,,0.0006,11,,failure: wrong digit
+4,4,3,most_digit,10,,9,,0.0008,12,,failure: wrong digit
+4,4,2,most_digit,17,,9,,0.0023,13,,failure: wrong digit
+1,1,0,most_digit,12,,9,,0.001,14,,failure: wrong digit
+5,5,0,most_digit,1,,9,,0.0001,15,,failure: wrong digit
+3,3,0,most_digit,12,,9,,0.0013,16,,failure: wrong digit
+3,1,1,most_digit,13,,9,,0.0017,17,,failure: wrong digit
+5,5,2,most_digit,13,,9,,0.0018,18,,failure: wrong digit
+2,1,0,most_digit,2,,9,,0.0001,19,,failure: wrong digit
+5,5,2,most_digit,7,,9,,0.0005,20,,failure: wrong digit
+1,1,0,most_digit,10,,9,,0.0008,21,,failure: wrong digit
+4,4,1,most_digit,14,,9,,0.0026,22,,failure: wrong digit
+2,2,2,most_digit,40,,9,,0.0042,23,,success
+3,3,0,most_digit,1,,9,,0.0001,24,,failure: wrong digit
+5,4,0,most_digit,4,,9,,0.0002,25,,failure: wrong digit
+2,0,0,most_digit,2,,9,,0.0001,26,,failure: wrong digit
+2,2,2,most_digit,16,,9,,0.002,27,,failure: wrong digit
+4,3,0,most_digit,6,,9,,0.0007,28,,failure: wrong digit
+4,4,1,most_digit,4,,9,,0.0002,29,,failure: wrong digit
+4,4,1,most_digit,16,,9,,0.0019,30,,failure: wrong digit
+1,1,0,most_digit,17,,9,,0.0025,31,,failure: wrong digit
+3,3,0,most_digit,4,,9,,0.0002,32,,failure: wrong digit
+3,3,3,most_digit,17,,9,,0.0041,33,,failure: wrong digit
+2,2,0,most_digit,3,,9,,0.0001,34,,failure: wrong digit
+2,2,0,most_digit,4,,9,,0.0002,35,,failure: wrong digit
+2,2,0,most_digit,18,,9,,0.0023,36,,failure: wrong digit
+1,1,0,most_digit,1,,9,,0.0001,37,,failure: wrong digit
+3,3,3,most_digit,13,,9,,0.0025,38,,failure: wrong digit
+4,4,1,most_digit,7,,9,,0.0004,39,,failure: wrong digit
+3,3,1,most_digit,9,,9,,0.001,40,,failure: wrong digit
+5,5,4,most_digit,38,,9,,0.0061,41,,success
+4,4,3,most_digit,40,,9,,0.0105,42,,success
+3,3,2,most_digit,18,,9,,0.0027,43,,failure: wrong digit
+2,1,0,most_digit,2,,9,,0.0001,44,,failure: wrong digit
+5,5,1,most_digit,8,,9,,0.0006,45,,failure: wrong digit
+2,2,0,most_digit,5,,9,,0.0003,46,,failure: wrong digit
+2,2,0,most_digit,18,,9,,0.0025,47,,failure: wrong digit
+2,2,0,most_digit,9,,9,,0.001,48,,failure: wrong digit
+4,4,1,most_digit,11,,9,,0.0015,49,,failure: wrong digit
+2,2,0,most_digit,11,,9,,0.0008,50,,failure: wrong digit
+4,4,3,most_digit,40,,9,,0.0092,51,,success
+2,2,1,most_digit,5,,9,,0.0002,52,,failure: wrong digit
+2,2,2,most_digit,22,,9,,0.0037,53,,failure: wrong digit
+2,2,0,most_digit,1,,9,,0.0001,54,,failure: wrong digit
+1,1,0,most_digit,14,,9,,0.0015,55,,failure: wrong digit
+5,5,0,most_digit,3,,9,,0.0002,56,,failure: wrong digit
+3,3,1,most_digit,16,,9,,0.0025,57,,failure: wrong digit
+5,5,0,most_digit,1,,9,,0.0001,58,,failure: wrong digit
+2,2,0,most_digit,2,,9,,0.0001,59,,failure: wrong digit
+3,3,0,most_digit,3,,9,,0.0002,60,,failure: wrong digit
+3,3,1,most_digit,6,,9,,0.0004,61,,failure: wrong digit
+3,3,0,most_digit,2,,9,,0.0001,62,,failure: wrong digit
+2,2,1,most_digit,15,,9,,0.0016,63,,failure: wrong digit
+6,5,0,most_digit,1,,9,,0.0001,64,,failure: wrong digit
+1,1,0,most_digit,11,,9,,0.0014,65,,failure: wrong digit
+1,1,1,most_digit,23,,9,,0.0028,66,,failure: wrong digit
+4,4,1,most_digit,6,,9,,0.0003,67,,failure: wrong digit
+3,3,3,most_digit,32,,9,,0.0046,68,,failure: wrong digit
+3,3,1,most_digit,7,,9,,0.0004,69,,failure: wrong digit
+1,1,0,most_digit,32,,9,,0.0052,70,,success
+3,3,3,most_digit,17,,9,,0.0021,71,,failure: wrong digit
+3,3,3,most_digit,32,,9,,0.0056,72,,failure: wrong digit
+4,4,2,most_digit,5,,9,,0.0002,73,,failure: wrong digit
+7,6,1,most_digit,8,,9,,0.0004,74,,failure: wrong digit
+1,1,1,most_digit,10,,9,,0.0011,75,,failure: wrong digit
+2,2,2,most_digit,11,,9,,0.0008,76,,failure: wrong digit
+1,1,1,most_digit,15,,9,,0.0023,77,,failure: wrong digit
+4,3,3,most_digit,27,,9,,0.0038,78,,failure: wrong digit
+4,4,0,most_digit,1,,9,,0.0001,79,,failure: wrong digit
+1,1,0,most_digit,16,,9,,0.0025,80,,failure: wrong digit
+3,3,2,most_digit,40,,9,,0.0072,81,,success
+5,5,0,most_digit,1,,9,,0.0001,82,,failure: wrong digit
+3,3,0,most_digit,7,,9,,0.001,83,,failure: wrong digit
+1,1,0,most_digit,7,,9,,0.0004,84,,failure: wrong digit
+3,3,2,most_digit,17,,9,,0.0021,85,,failure: wrong digit
+5,5,0,most_digit,3,,9,,0.0001,86,,failure: wrong digit
+0,0,0,most_digit,19,,9,,0.0024,87,,failure: wrong digit
+1,1,1,most_digit,7,,9,,0.0005,88,,failure: wrong digit
+4,3,1,most_digit,9,,9,,0.0011,89,,failure: wrong digit
+4,4,1,most_digit,16,,9,,0.0018,90,,failure: wrong digit
+5,5,2,most_digit,10,,9,,0.0008,91,,failure: wrong digit
+4,3,3,most_digit,40,,9,,0.0069,92,,success
+0,0,0,most_digit,2,,9,,0.0001,93,,failure: wrong digit
+2,2,0,most_digit,5,,9,,0.0004,94,,failure: wrong digit
+4,4,1,most_digit,12,,9,,0.001,95,,failure: wrong digit
+1,1,1,most_digit,8,,9,,0.0005,96,,failure: wrong digit
+4,4,0,most_digit,2,,9,,0.0001,97,,failure: wrong digit
+1,1,1,most_digit,15,,9,,0.0017,98,,failure: wrong digit
+4,4,2,most_digit,16,,9,,0.0026,99,,failure: wrong digit
+,,,exact_total,30,,8,8,0.0069,0,1,success
+,,,exact_total,36,,8,8,0.0063,1,1,success
+,,,exact_total,36,,8,8,0.0063,2,1,success
+,,,exact_total,16,,8,8,0.0015,3,1,success
+,,,exact_total,32,,8,8,0.0047,4,1,success
+,,,exact_total,22,,8,8,0.0045,5,1,success
+,,,exact_total,36,,8,0,0.0099,6,1,failure: early stop
+,,,exact_total,34,,8,0,0.0091,7,1,failure: early stop
+,,,exact_total,40,,8,8,0.008,8,1,success
+,,,exact_total,24,,8,8,0.0045,9,1,success
+,,,exact_total,36,,8,8,0.008,10,1,success
+,,,exact_total,18,,8,8,0.0027,11,1,success
+,,,exact_total,26,,8,8,0.003,12,1,success
+,,,exact_total,32,,8,8,0.0055,13,1,success
+,,,exact_total,18,,8,8,0.0062,14,1,success
+,,,exact_total,31,,8,0,0.0139,15,1,failure: early stop
+,,,exact_total,34,,8,8,0.005,16,1,success
+,,,exact_total,34,,8,8,0.0067,17,1,success
+,,,exact_total,22,,8,8,0.0032,18,1,success
+,,,exact_total,14,,8,8,0.0064,19,1,success
+,,,exact_total,18,,8,8,0.0034,20,1,success
+,,,exact_total,14,,8,8,0.0136,21,1,success
+,,,exact_total,22,,8,8,0.0091,22,1,success
+,,,exact_total,31,,8,0,0.0073,23,1,failure: early stop
+,,,exact_total,36,,8,8,0.0056,24,1,success
+,,,exact_total,14,,8,8,0.001,25,1,success
+,,,exact_total,14,,8,8,0.0019,26,1,success
+,,,exact_total,31,,8,0,0.0065,27,1,failure: early stop
+,,,exact_total,20,,8,8,0.0066,28,1,success
+,,,exact_total,35,,8,0,0.0092,29,1,failure: early stop
+,,,exact_total,33,,8,0,0.0114,30,1,failure: early stop
+,,,exact_total,35,,8,0,0.012,31,1,failure: early stop
+,,,exact_total,14,,8,8,0.0009,32,1,success
+,,,exact_total,32,,8,0,0.0123,33,1,failure: early stop
+,,,exact_total,37,,8,0,0.0073,34,1,failure: early stop
+,,,exact_total,26,,8,8,0.0037,35,1,success
+,,,exact_total,26,,8,8,0.0032,36,1,success
+,,,exact_total,36,,8,8,0.0111,37,1,success
+,,,exact_total,40,,8,8,0.0151,38,1,success
+,,,exact_total,22,,8,8,0.0037,39,1,success
+,,,exact_total,36,,8,0,0.0082,40,1,failure: early stop
+,,,exact_total,14,,8,8,0.0021,41,1,success
+,,,exact_total,18,,8,8,0.004,42,1,success
+,,,exact_total,26,,8,8,0.0025,43,1,success
+,,,exact_total,18,,8,8,0.0025,44,1,success
+,,,exact_total,33,,8,0,0.008,45,1,failure: early stop
+,,,exact_total,14,,8,8,0.0015,46,1,success
+,,,exact_total,38,,8,8,0.0066,47,1,success
+,,,exact_total,24,,8,8,0.004,48,1,success
+,,,exact_total,34,,8,0,0.011,49,1,failure: early stop
+,,,exact_total,33,,8,0,0.0096,50,1,failure: early stop
+,,,exact_total,26,,8,8,0.0027,51,1,success
+,,,exact_total,35,,8,0,0.0105,52,1,failure: early stop
+,,,exact_total,27,,8,0,0.0065,53,1,failure: early stop
+,,,exact_total,31,,8,0,0.0067,54,1,failure: early stop
+,,,exact_total,16,,8,8,0.0072,55,1,success
+,,,exact_total,34,,8,8,0.0109,56,1,success
+,,,exact_total,32,,8,0,0.0098,57,1,failure: early stop
+,,,exact_total,33,,8,0,0.0062,58,1,failure: early stop
+,,,exact_total,18,,8,8,0.0072,59,1,success
+,,,exact_total,33,,8,0,0.0115,60,1,failure: early stop
+,,,exact_total,24,,8,8,0.0045,61,1,success
+,,,exact_total,34,,8,8,0.0101,62,1,success
+,,,exact_total,34,,8,8,0.0059,63,1,success
+,,,exact_total,33,,8,0,0.0088,64,1,failure: early stop
+,,,exact_total,14,,8,8,0.0009,65,1,success
+,,,exact_total,38,,8,8,0.0095,66,1,success
+,,,exact_total,31,,8,0,0.0087,67,1,failure: early stop
+,,,exact_total,37,,8,0,0.0094,68,1,failure: early stop
+,,,exact_total,38,,8,8,0.009,69,1,success
+,,,exact_total,32,,8,8,0.006,70,1,success
+,,,exact_total,30,,8,8,0.005,71,1,success
+,,,exact_total,24,,8,8,0.0052,72,1,success
+,,,exact_total,36,,8,0,0.0104,73,1,failure: early stop
+,,,exact_total,32,,8,8,0.0087,74,1,success
+,,,exact_total,22,,8,8,0.0022,75,1,success
+,,,exact_total,16,,8,8,0.0009,76,1,success
+,,,exact_total,26,,8,8,0.0058,77,1,success
+,,,exact_total,38,,8,8,0.008,78,1,success
+,,,exact_total,32,,8,0,0.0086,79,1,failure: early stop
+,,,exact_total,31,,8,0,0.0105,80,1,failure: early stop
+,,,exact_total,28,,8,8,0.0036,81,1,success
+,,,exact_total,38,,8,8,0.0102,82,1,success
+,,,exact_total,35,,8,0,0.0132,83,1,failure: early stop
+,,,exact_total,30,,8,8,0.006,84,1,success
+,,,exact_total,32,,8,8,0.0056,85,1,success
+,,,exact_total,22,,8,8,0.0039,86,1,success
+,,,exact_total,20,,8,8,0.0148,87,1,success
+,,,exact_total,12,,8,8,0.0065,88,1,success
+,,,exact_total,35,,8,0,0.0069,89,1,failure: early stop
+,,,exact_total,32,,8,0,0.0094,90,1,failure: early stop
+,,,exact_total,33,,8,0,0.0079,91,1,failure: early stop
+,,,exact_total,34,,8,0,0.0093,92,1,failure: early stop
+,,,exact_total,24,,8,8,0.0029,93,1,success
+,,,exact_total,35,,8,0,0.0084,94,1,failure: early stop
+,,,exact_total,30,,8,8,0.0074,95,1,success
+,,,exact_total,32,,8,8,0.0072,96,1,success
+,,,exact_total,27,,8,0,0.0064,97,1,failure: early stop
+,,,exact_total,34,,8,0,0.0089,98,1,failure: early stop
+,,,exact_total,22,,8,8,0.0037,99,1,success
+,,,exact_total,32,,12,12,0.0086,0,1,success
+,,,exact_total,38,,12,12,0.0117,1,1,success
+,,,exact_total,31,,12,0,0.0106,2,1,failure: early stop
+,,,exact_total,24,,12,12,0.0019,3,1,success
+,,,exact_total,22,,12,12,0.0016,4,1,success
+,,,exact_total,37,,12,0,0.0182,5,1,failure: early stop
+,,,exact_total,32,,12,12,0.0082,6,1,success
+,,,exact_total,34,,12,12,0.0081,7,1,success
+,,,exact_total,31,,12,0,0.0151,8,1,failure: early stop
+,,,exact_total,20,,12,12,0.0023,9,1,success
+,,,exact_total,36,,12,12,0.007,10,1,success
+,,,exact_total,24,,12,12,0.0039,11,1,success
+,,,exact_total,36,,12,12,0.0091,12,1,success
+,,,exact_total,38,,12,12,0.0092,13,1,success
+,,,exact_total,18,,12,12,0.018,14,1,success
+,,,exact_total,26,,12,12,0.0041,15,1,success
+,,,exact_total,32,,12,0,0.013,16,1,failure: early stop
+,,,exact_total,11,,12,0,0.0021,17,1,failure: wrong digit
+,,,exact_total,12,,12,12,0.0095,18,1,success
+,,,exact_total,24,,12,12,0.0043,19,1,success
+,,,exact_total,20,,12,12,0.0042,20,1,success
+,,,exact_total,34,,12,12,0.0068,21,1,success
+,,,exact_total,26,,12,12,0.0028,22,1,success
+,,,exact_total,31,,12,0,0.009,23,1,failure: early stop
+,,,exact_total,38,,12,12,0.008,24,1,success
+,,,exact_total,30,,12,12,0.0068,25,1,success
+,,,exact_total,24,,12,12,0.0077,26,1,success
+,,,exact_total,31,,12,0,0.0089,27,1,failure: early stop
+,,,exact_total,24,,12,12,0.0033,28,1,success
+,,,exact_total,35,,12,0,0.016,29,1,failure: early stop
+,,,exact_total,30,,12,12,0.0089,30,1,success
+,,,exact_total,22,,12,12,0.0016,31,1,success
+,,,exact_total,6,,12,3,0.0004,32,1,failure: wrong digit
+,,,exact_total,26,,12,12,0.0091,33,1,success
+,,,exact_total,37,,12,0,0.0099,34,1,failure: early stop
+,,,exact_total,14,,12,3,0.0046,35,1,failure: wrong digit
+,,,exact_total,32,,12,0,0.0119,36,1,failure: early stop
+,,,exact_total,36,,12,12,0.018,37,1,success
+,,,exact_total,34,,12,0,0.0206,38,1,failure: early stop
+,,,exact_total,22,,12,12,0.0026,39,1,success
+,,,exact_total,36,,12,0,0.0147,40,1,failure: early stop
+,,,exact_total,22,,12,12,0.0035,41,1,success
+,,,exact_total,20,,12,12,0.005,42,1,success
+,,,exact_total,37,,12,0,0.0156,43,1,failure: early stop
+,,,exact_total,12,,12,12,0.0013,44,1,success
+,,,exact_total,30,,12,12,0.0084,45,1,success
+,,,exact_total,20,,12,12,0.0047,46,1,success
+,,,exact_total,32,,12,0,0.011,47,1,failure: early stop
+,,,exact_total,38,,12,12,0.0178,48,1,success
+,,,exact_total,34,,12,0,0.0169,49,1,failure: early stop
+,,,exact_total,38,,12,12,0.0115,50,1,success
+,,,exact_total,30,,12,12,0.0085,51,1,success
+,,,exact_total,38,,12,12,0.0124,52,1,success
+,,,exact_total,38,,12,12,0.0083,53,1,success
+,,,exact_total,31,,12,0,0.014,54,1,failure: early stop
+,,,exact_total,16,,12,12,0.0042,55,1,success
+,,,exact_total,28,,12,12,0.0099,56,1,success
+,,,exact_total,32,,12,0,0.0125,57,1,failure: early stop
+,,,exact_total,33,,12,0,0.0132,58,1,failure: early stop
+,,,exact_total,22,,12,12,0.0029,59,1,success
+,,,exact_total,30,,12,12,0.0092,60,1,success
+,,,exact_total,8,,12,3,0.001,61,1,failure: wrong digit
+,,,exact_total,28,,12,12,0.0078,62,1,success
+,,,exact_total,34,,12,12,0.0093,63,1,success
+,,,exact_total,24,,12,12,0.0065,64,1,success
+,,,exact_total,32,,12,12,0.0062,65,1,success
+,,,exact_total,35,,12,0,0.012,66,1,failure: early stop
+,,,exact_total,31,,12,5,0.0095,67,1,failure: wrong digit
+,,,exact_total,20,,12,12,0.0018,68,1,success
+,,,exact_total,36,,12,12,0.0129,69,1,success
+,,,exact_total,34,,12,12,0.0061,70,1,success
+,,,exact_total,20,,12,12,0.0149,71,1,success
+,,,exact_total,24,,12,12,0.006,72,1,success
+,,,exact_total,20,,12,12,0.0072,73,1,success
+,,,exact_total,32,,12,12,0.0041,74,1,success
+,,,exact_total,22,,12,12,0.0067,75,1,success
+,,,exact_total,35,,12,0,0.016,76,1,failure: early stop
+,,,exact_total,12,,12,12,0.0065,77,1,success
+,,,exact_total,14,,12,12,0.0136,78,1,success
+,,,exact_total,32,,12,0,0.0134,79,1,failure: early stop
+,,,exact_total,28,,12,12,0.0065,80,1,success
+,,,exact_total,22,,12,12,0.004,81,1,success
+,,,exact_total,22,,12,12,0.0016,82,1,success
+,,,exact_total,32,,12,12,0.0073,83,1,success
+,,,exact_total,26,,12,12,0.0058,84,1,success
+,,,exact_total,38,,12,12,0.0066,85,1,success
+,,,exact_total,32,,12,0,0.012,86,1,failure: early stop
+,,,exact_total,14,,12,12,0.0029,87,1,success
+,,,exact_total,26,,12,12,0.0067,88,1,success
+,,,exact_total,30,,12,12,0.0077,89,1,success
+,,,exact_total,26,,12,12,0.0034,90,1,success
+,,,exact_total,33,,12,0,0.0136,91,1,failure: early stop
+,,,exact_total,30,,12,12,0.0051,92,1,success
+,,,exact_total,20,,12,12,0.0012,93,1,success
+,,,exact_total,28,,12,12,0.0072,94,1,success
+,,,exact_total,32,,12,12,0.0092,95,1,success
+,,,exact_total,34,,12,12,0.0089,96,1,success
+,,,exact_total,27,,12,0,0.0088,97,1,failure: early stop
+,,,exact_total,34,,12,0,0.0123,98,1,failure: early stop
+,,,exact_total,26,,12,12,0.0073,99,1,success
+,,,exact_total,27,,16,7,0.0081,0,1,failure: wrong digit
+,,,exact_total,38,,16,16,0.0105,1,1,success
+,,,exact_total,32,,16,16,0.0081,2,1,success
+,,,exact_total,15,,16,7,0.002,3,1,failure: wrong digit
+,,,exact_total,11,,16,0,0.0015,4,1,failure: wrong digit
+,,,exact_total,28,,16,16,0.0021,5,1,success
+,,,exact_total,28,,16,7,0.008,6,1,failure: wrong digit
+,,,exact_total,26,,16,16,0.0031,7,1,success
+,,,exact_total,30,,16,16,0.0103,8,1,success
+,,,exact_total,34,,16,16,0.0096,9,1,success
+,,,exact_total,35,,16,0,0.0148,10,1,failure: early stop
+,,,exact_total,31,,16,3,0.0116,11,1,failure: wrong digit
+,,,exact_total,38,,16,16,0.0111,12,1,success
+,,,exact_total,24,,16,16,0.0027,13,1,success
+,,,exact_total,32,,16,0,0.0136,14,1,failure: early stop
+,,,exact_total,26,,16,16,0.0049,15,1,success
+,,,exact_total,32,,16,0,0.0125,16,1,failure: early stop
+,,,exact_total,22,,16,16,0.0023,17,1,success
+,,,exact_total,14,,16,2,0.0029,18,1,failure: wrong digit
+,,,exact_total,26,,16,16,0.0057,19,1,success
+,,,exact_total,9,,16,2,0.0015,20,1,failure: wrong digit
+,,,exact_total,10,,16,0,0.0016,21,1,failure: wrong digit
+,,,exact_total,28,,16,16,0.0112,22,1,success
+,,,exact_total,22,,16,16,0.004,23,1,success
+,,,exact_total,40,,16,16,0.0145,24,1,success
+,,,exact_total,34,,16,16,0.0104,25,1,success
+,,,exact_total,18,,16,2,0.0046,26,1,failure: wrong digit
+,,,exact_total,31,,16,0,0.009,27,1,failure: early stop
+,,,exact_total,16,,16,16,0.0038,28,1,success
+,,,exact_total,36,,16,16,0.0095,29,1,success
+,,,exact_total,36,,16,16,0.0104,30,1,success
+,,,exact_total,35,,16,0,0.0143,31,1,failure: early stop
+,,,exact_total,30,,16,16,0.0087,32,1,success
+,,,exact_total,26,,16,16,0.0097,33,1,success
+,,,exact_total,37,,16,0,0.01,34,1,failure: early stop
+,,,exact_total,8,,16,7,0.0012,35,1,failure: wrong digit
+,,,exact_total,26,,16,7,0.0057,36,1,failure: wrong digit
+,,,exact_total,16,,16,7,0.0032,37,1,failure: wrong digit
+,,,exact_total,28,,16,16,0.0086,38,1,success
+,,,exact_total,20,,16,16,0.0019,39,1,success
+,,,exact_total,34,,16,16,0.0084,40,1,success
+,,,exact_total,20,,16,16,0.0042,41,1,success
+,,,exact_total,34,,16,16,0.0073,42,1,success
+,,,exact_total,37,,16,0,0.0157,43,1,failure: early stop
+,,,exact_total,20,,16,16,0.0018,44,1,success
+,,,exact_total,22,,16,16,0.0042,45,1,success
+,,,exact_total,26,,16,16,0.0066,46,1,success
+,,,exact_total,30,,16,2,0.0095,47,1,failure: wrong digit
+,,,exact_total,27,,16,7,0.0061,48,1,failure: wrong digit
+,,,exact_total,39,,16,7,0.0188,49,1,failure: wrong digit
+,,,exact_total,33,,16,0,0.014,50,1,failure: early stop
+,,,exact_total,38,,16,16,0.0077,51,1,success
+,,,exact_total,40,,16,16,0.0163,52,1,success
+,,,exact_total,38,,16,16,0.0092,53,1,success
+,,,exact_total,24,,16,16,0.0069,54,1,success
+,,,exact_total,28,,16,16,0.0044,55,1,success
+,,,exact_total,24,,16,16,0.0055,56,1,success
+,,,exact_total,32,,16,0,0.0137,57,1,failure: early stop
+,,,exact_total,33,,16,0,0.0127,58,1,failure: early stop
+,,,exact_total,28,,16,16,0.0048,59,1,success
+,,,exact_total,34,,16,16,0.0089,60,1,success
+,,,exact_total,28,,16,16,0.0064,61,1,success
+,,,exact_total,26,,16,16,0.0085,62,1,success
+,,,exact_total,31,,16,0,0.0119,63,1,failure: early stop
+,,,exact_total,17,,16,7,0.0041,64,1,failure: wrong digit
+,,,exact_total,33,,16,0,0.0097,65,1,failure: early stop
+,,,exact_total,36,,16,16,0.0076,66,1,success
+,,,exact_total,21,,16,0,0.0055,67,1,failure: wrong digit
+,,,exact_total,37,,16,0,0.014,68,1,failure: early stop
+,,,exact_total,37,,16,0,0.0172,69,1,failure: early stop
+,,,exact_total,30,,16,16,0.0044,70,1,success
+,,,exact_total,28,,16,16,0.0061,71,1,success
+,,,exact_total,24,,16,16,0.0023,72,1,success
+,,,exact_total,36,,16,0,0.0172,73,1,failure: early stop
+,,,exact_total,32,,16,16,0.0151,74,1,success
+,,,exact_total,18,,16,7,0.0053,75,1,failure: wrong digit
+,,,exact_total,21,,16,7,0.0062,76,1,failure: wrong digit
+,,,exact_total,31,,16,0,0.0118,77,1,failure: early stop
+,,,exact_total,30,,16,16,0.0036,78,1,success
+,,,exact_total,32,,16,0,0.0144,79,1,failure: early stop
+,,,exact_total,16,,16,0,0.0032,80,1,failure: wrong digit
+,,,exact_total,20,,16,16,0.0021,81,1,success
+,,,exact_total,9,,16,2,0.0014,82,1,failure: wrong digit
+,,,exact_total,19,,16,5,0.0052,83,1,failure: wrong digit
+,,,exact_total,19,,16,2,0.0056,84,1,failure: wrong digit
+,,,exact_total,29,,16,7,0.0083,85,1,failure: wrong digit
+,,,exact_total,20,,16,16,0.0028,86,1,success
+,,,exact_total,26,,16,16,0.0049,87,1,success
+,,,exact_total,21,,16,7,0.0061,88,1,failure: wrong digit
+,,,exact_total,35,,16,0,0.0123,89,1,failure: early stop
+,,,exact_total,20,,16,16,0.0024,90,1,success
+,,,exact_total,38,,16,16,0.0141,91,1,success
+,,,exact_total,36,,16,16,0.0075,92,1,success
+,,,exact_total,31,,16,0,0.01,93,1,failure: early stop
+,,,exact_total,25,,16,2,0.0068,94,1,failure: wrong digit
+,,,exact_total,22,,16,16,0.0051,95,1,success
+,,,exact_total,33,,16,0,0.012,96,1,failure: early stop
+,,,exact_total,27,,16,0,0.0105,97,1,failure: early stop
+,,,exact_total,34,,16,0,0.0129,98,1,failure: early stop
+,,,exact_total,26,,16,16,0.0064,99,1,success
+,,,exact_total,21,,20,5,0.0051,0,1,failure: wrong digit
+,,,exact_total,28,,20,20,0.0051,1,1,success
+,,,exact_total,19,,20,11,0.0029,2,1,failure: wrong digit
+,,,exact_total,17,,20,11,0.0028,3,1,failure: wrong digit
+,,,exact_total,15,,20,0,0.0029,4,1,failure: wrong digit
+,,,exact_total,30,,20,20,0.0024,5,1,success
+,,,exact_total,28,,20,2,0.0081,6,1,failure: wrong digit
+,,,exact_total,19,,20,0,0.0037,7,1,failure: wrong digit
+,,,exact_total,36,,20,20,0.0068,8,1,success
+,,,exact_total,21,,20,2,0.0049,9,1,failure: wrong digit
+,,,exact_total,36,,20,20,0.0115,10,1,success
+,,,exact_total,9,,20,0,0.0007,11,1,failure: wrong digit
+,,,exact_total,24,,20,20,0.0049,12,1,success
+,,,exact_total,24,,20,20,0.0033,13,1,success
+,,,exact_total,22,,20,20,0.0067,14,1,success
+,,,exact_total,28,,20,20,0.0135,15,1,success
+,,,exact_total,14,,20,9,0.0024,16,1,failure: wrong digit
+,,,exact_total,24,,20,20,0.0026,17,1,success
+,,,exact_total,22,,20,20,0.0017,18,1,success
+,,,exact_total,9,,20,0,0.0013,19,1,failure: wrong digit
+,,,exact_total,9,,20,2,0.0014,20,1,failure: wrong digit
+,,,exact_total,10,,20,0,0.0017,21,1,failure: wrong digit
+,,,exact_total,14,,20,0,0.0039,22,1,failure: wrong digit
+,,,exact_total,16,,20,20,0.0016,23,1,success
+,,,exact_total,11,,20,9,0.0009,24,1,failure: wrong digit
+,,,exact_total,20,,20,20,0.0031,25,1,success
+,,,exact_total,16,,20,6,0.0032,26,1,failure: wrong digit
+,,,exact_total,28,,20,11,0.0069,27,1,failure: wrong digit
+,,,exact_total,22,,20,20,0.0085,28,1,success
+,,,exact_total,30,,20,6,0.0102,29,1,failure: wrong digit
+,,,exact_total,33,,20,0,0.0148,30,1,failure: early stop
+,,,exact_total,31,,20,11,0.0107,31,1,failure: wrong digit
+,,,exact_total,16,,20,3,0.0031,32,1,failure: wrong digit
+,,,exact_total,32,,20,0,0.0193,33,1,failure: early stop
+,,,exact_total,20,,20,20,0.0028,34,1,success
+,,,exact_total,9,,20,0,0.001,35,1,failure: wrong digit
+,,,exact_total,28,,20,20,0.0057,36,1,success
+,,,exact_total,16,,20,2,0.0029,37,1,failure: wrong digit
+,,,exact_total,24,,20,20,0.008,38,1,success
+,,,exact_total,11,,20,2,0.0013,39,1,failure: wrong digit
+,,,exact_total,32,,20,20,0.0091,40,1,success
+,,,exact_total,22,,20,20,0.0041,41,1,success
+,,,exact_total,26,,20,20,0.0084,42,1,success
+,,,exact_total,26,,20,20,0.0043,43,1,success
+,,,exact_total,20,,20,6,0.0052,44,1,failure: wrong digit
+,,,exact_total,19,,20,11,0.0046,45,1,failure: wrong digit
+,,,exact_total,10,,20,2,0.0012,46,1,failure: wrong digit
+,,,exact_total,30,,20,2,0.0095,47,1,failure: wrong digit
+,,,exact_total,19,,20,11,0.0029,48,1,failure: wrong digit
+,,,exact_total,11,,20,0,0.0019,49,1,failure: wrong digit
+,,,exact_total,11,,20,0,0.0011,50,1,failure: wrong digit
+,,,exact_total,38,,20,20,0.0072,51,1,success
+,,,exact_total,31,,20,11,0.012,52,1,failure: wrong digit
+,,,exact_total,26,,20,20,0.003,53,1,success
+,,,exact_total,22,,20,20,0.0062,54,1,success
+,,,exact_total,26,,20,9,0.0071,55,1,failure: wrong digit
+,,,exact_total,15,,20,2,0.0018,56,1,failure: wrong digit
+,,,exact_total,32,,20,0,0.0132,57,1,failure: early stop
+,,,exact_total,33,,20,0,0.0125,58,1,failure: early stop
+,,,exact_total,24,,20,20,0.0047,59,1,success
+,,,exact_total,13,,20,6,0.0015,60,1,failure: wrong digit
+,,,exact_total,6,,20,0,0.0006,61,1,failure: wrong digit
+,,,exact_total,28,,20,20,0.0088,62,1,success
+,,,exact_total,15,,20,0,0.0026,63,1,failure: wrong digit
+,,,exact_total,19,,20,11,0.004,64,1,failure: wrong digit
+,,,exact_total,21,,20,11,0.0038,65,1,failure: wrong digit
+,,,exact_total,28,,20,20,0.0078,66,1,success
+,,,exact_total,14,,20,2,0.0024,67,1,failure: wrong digit
+,,,exact_total,37,,20,0,0.0134,68,1,failure: early stop
+,,,exact_total,37,,20,0,0.0173,69,1,failure: early stop
+,,,exact_total,29,,20,0,0.0077,70,1,failure: early stop
+,,,exact_total,22,,20,20,0.0037,71,1,success
+,,,exact_total,28,,20,20,0.0037,72,1,success
+,,,exact_total,36,,20,0,0.0157,73,1,failure: early stop
+,,,exact_total,22,,20,20,0.0062,74,1,success
+,,,exact_total,10,,20,0,0.0022,75,1,failure: wrong digit
+,,,exact_total,22,,20,20,0.0101,76,1,success
+,,,exact_total,25,,20,2,0.0079,77,1,failure: wrong digit
+,,,exact_total,22,,20,20,0.0022,78,1,success
+,,,exact_total,17,,20,2,0.0053,79,1,failure: wrong digit
+,,,exact_total,18,,20,9,0.0038,80,1,failure: wrong digit
+,,,exact_total,18,,20,20,0.0061,81,1,success
+,,,exact_total,9,,20,2,0.0008,82,1,failure: wrong digit
+,,,exact_total,13,,20,0,0.0036,83,1,failure: wrong digit
+,,,exact_total,19,,20,11,0.0027,84,1,failure: wrong digit
+,,,exact_total,25,,20,11,0.006,85,1,failure: wrong digit
+,,,exact_total,15,,20,11,0.0016,86,1,failure: wrong digit
+,,,exact_total,30,,20,20,0.0034,87,1,success
+,,,exact_total,7,,20,0,0.0008,88,1,failure: wrong digit
+,,,exact_total,35,,20,0,0.012,89,1,failure: early stop
+,,,exact_total,16,,20,0,0.0032,90,1,failure: wrong digit
+,,,exact_total,16,,20,11,0.0029,91,1,failure: wrong digit
+,,,exact_total,34,,20,0,0.0117,92,1,failure: early stop
+,,,exact_total,15,,20,0,0.0029,93,1,failure: wrong digit
+,,,exact_total,24,,20,11,0.0065,94,1,failure: wrong digit
+,,,exact_total,12,,20,0,0.0015,95,1,failure: wrong digit
+,,,exact_total,34,,20,11,0.0092,96,1,failure: wrong digit
+,,,exact_total,4,,20,5,0.0003,97,1,failure: wrong digit
+,,,exact_total,28,,20,20,0.0036,98,1,success
+,,,exact_total,18,,20,2,0.0043,99,1,failure: wrong digit
+,,,exact_total,27,,25,7,0.008,0,1,failure: wrong digit
+,,,exact_total,38,,25,25,0.0111,1,1,success
+,,,exact_total,32,,25,25,0.0091,2,1,success
+,,,exact_total,18,,25,16,0.0024,3,1,failure: wrong digit
+,,,exact_total,15,,25,0,0.0029,4,1,failure: wrong digit
+,,,exact_total,34,,25,25,0.0067,5,1,success
+,,,exact_total,28,,25,7,0.0083,6,1,failure: wrong digit
+,,,exact_total,19,,25,0,0.0034,7,1,failure: wrong digit
+,,,exact_total,30,,25,25,0.0104,8,1,success
+,,,exact_total,29,,25,14,0.0098,9,1,failure: wrong digit
+,,,exact_total,35,,25,0,0.0157,10,1,failure: early stop
+,,,exact_total,31,,25,3,0.0134,11,1,failure: wrong digit
+,,,exact_total,30,,25,10,0.0123,12,1,failure: wrong digit
+,,,exact_total,26,,25,25,0.0029,13,1,success
+,,,exact_total,32,,25,0,0.014,14,1,failure: early stop
+,,,exact_total,26,,25,25,0.006,15,1,success
+,,,exact_total,32,,25,0,0.0135,16,1,failure: early stop
+,,,exact_total,11,,25,0,0.0021,17,1,failure: wrong digit
+,,,exact_total,14,,25,2,0.0034,18,1,failure: wrong digit
+,,,exact_total,23,,25,14,0.0063,19,1,failure: wrong digit
+,,,exact_total,9,,25,2,0.0015,20,1,failure: wrong digit
+,,,exact_total,18,,25,14,0.0089,21,1,failure: wrong digit
+,,,exact_total,26,,25,5,0.0125,22,1,failure: wrong digit
+,,,exact_total,22,,25,25,0.0042,23,1,success
+,,,exact_total,38,,25,16,0.0173,24,1,failure: wrong digit
+,,,exact_total,30,,25,5,0.0111,25,1,failure: wrong digit
+,,,exact_total,18,,25,2,0.005,26,1,failure: wrong digit
+,,,exact_total,31,,25,0,0.0089,27,1,failure: early stop
+,,,exact_total,18,,25,25,0.0038,28,1,success
+,,,exact_total,36,,25,25,0.0115,29,1,success
+,,,exact_total,36,,25,25,0.0108,30,1,success
+,,,exact_total,35,,25,0,0.0141,31,1,failure: early stop
+,,,exact_total,26,,25,4,0.0086,32,1,failure: wrong digit
+,,,exact_total,22,,25,12,0.0097,33,1,failure: wrong digit
+,,,exact_total,37,,25,0,0.0101,34,1,failure: early stop
+,,,exact_total,9,,25,0,0.0015,35,1,failure: wrong digit
+,,,exact_total,26,,25,7,0.0057,36,1,failure: wrong digit
+,,,exact_total,16,,25,7,0.0032,37,1,failure: wrong digit
+,,,exact_total,28,,25,25,0.0098,38,1,success
+,,,exact_total,11,,25,2,0.0014,39,1,failure: wrong digit
+,,,exact_total,34,,25,25,0.0097,40,1,success
+,,,exact_total,26,,25,25,0.0054,41,1,success
+,,,exact_total,36,,25,25,0.0145,42,1,success
+,,,exact_total,37,,25,0,0.0155,43,1,failure: early stop
+,,,exact_total,14,,25,16,0.0017,44,1,failure: wrong digit
+,,,exact_total,21,,25,16,0.0051,45,1,failure: wrong digit
+,,,exact_total,18,,25,2,0.0051,46,1,failure: wrong digit
+,,,exact_total,30,,25,2,0.0096,47,1,failure: wrong digit
+,,,exact_total,20,,25,2,0.0048,48,1,failure: wrong digit
+,,,exact_total,34,,25,0,0.0188,49,1,failure: early stop
+,,,exact_total,33,,25,0,0.0136,50,1,failure: early stop
+,,,exact_total,40,,25,25,0.0188,51,1,success
+,,,exact_total,35,,25,16,0.0181,52,1,failure: wrong digit
+,,,exact_total,38,,25,25,0.0097,53,1,success
+,,,exact_total,24,,25,25,0.0073,54,1,success
+,,,exact_total,26,,25,16,0.0048,55,1,failure: wrong digit
+,,,exact_total,28,,25,25,0.0063,56,1,success
+,,,exact_total,32,,25,0,0.013,57,1,failure: early stop
+,,,exact_total,33,,25,0,0.013,58,1,failure: early stop
+,,,exact_total,24,,25,11,0.0058,59,1,failure: wrong digit
+,,,exact_total,27,,25,10,0.0085,60,1,failure: wrong digit
+,,,exact_total,28,,25,25,0.0065,61,1,success
+,,,exact_total,23,,25,2,0.0083,62,1,failure: wrong digit
+,,,exact_total,31,,25,0,0.0115,63,1,failure: early stop
+,,,exact_total,19,,25,16,0.0044,64,1,failure: wrong digit
+,,,exact_total,33,,25,0,0.009,65,1,failure: early stop
+,,,exact_total,36,,25,25,0.0076,66,1,success
+,,,exact_total,21,,25,0,0.0058,67,1,failure: wrong digit
+,,,exact_total,37,,25,0,0.0137,68,1,failure: early stop
+,,,exact_total,37,,25,0,0.0172,69,1,failure: early stop
+,,,exact_total,29,,25,0,0.0079,70,1,failure: early stop
+,,,exact_total,28,,25,25,0.0075,71,1,success
+,,,exact_total,34,,25,25,0.0102,72,1,success
+,,,exact_total,36,,25,0,0.0163,73,1,failure: early stop
+,,,exact_total,28,,25,2,0.0131,74,1,failure: wrong digit
+,,,exact_total,26,,25,16,0.0081,75,1,failure: wrong digit
+,,,exact_total,23,,25,16,0.0065,76,1,failure: wrong digit
+,,,exact_total,31,,25,0,0.0108,77,1,failure: early stop
+,,,exact_total,30,,25,25,0.0041,78,1,success
+,,,exact_total,32,,25,0,0.014,79,1,failure: early stop
+,,,exact_total,18,,25,9,0.0043,80,1,failure: wrong digit
+,,,exact_total,20,,25,25,0.002,81,1,success
+,,,exact_total,9,,25,2,0.0008,82,1,failure: wrong digit
+,,,exact_total,19,,25,5,0.0057,83,1,failure: wrong digit
+,,,exact_total,25,,25,11,0.0085,84,1,failure: wrong digit
+,,,exact_total,29,,25,7,0.0082,85,1,failure: wrong digit
+,,,exact_total,19,,25,16,0.0029,86,1,failure: wrong digit
+,,,exact_total,19,,25,0,0.0046,87,1,failure: wrong digit
+,,,exact_total,17,,25,5,0.0046,88,1,failure: wrong digit
+,,,exact_total,35,,25,0,0.0126,89,1,failure: early stop
+,,,exact_total,16,,25,0,0.0029,90,1,failure: wrong digit
+,,,exact_total,33,,25,5,0.0136,91,1,failure: wrong digit
+,,,exact_total,38,,25,25,0.0075,92,1,success
+,,,exact_total,31,,25,0,0.0104,93,1,failure: early stop
+,,,exact_total,24,,25,11,0.0063,94,1,failure: wrong digit
+,,,exact_total,12,,25,0,0.0022,95,1,failure: wrong digit
+,,,exact_total,33,,25,0,0.0113,96,1,failure: early stop
+,,,exact_total,27,,25,0,0.0095,97,1,failure: early stop
+,,,exact_total,34,,25,0,0.0132,98,1,failure: early stop
+,,,exact_total,22,,25,16,0.0067,99,1,failure: wrong digit

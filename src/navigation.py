@@ -1,8 +1,7 @@
+import numpy as np
 from collections import deque
 from functools import lru_cache
 from itertools import combinations, permutations
-
-import numpy as np
 
 from board import SIZE, START, EXIT, MAX_MOVES, MOVES, neighbors, safe_path_exists
 
@@ -11,28 +10,27 @@ MAX_SUBSETS = 3000   # cap on how many candidate plans we look at per decision
 LOOKAHEAD_DEPTH = 2  # how many exploration steps ahead the robot thinks when searching for the exit
 BIG = 99             # cost of a situation where no safe cell is left to explore
 
-# INFERENCE HELPERS
-# every cell gets one bit, so a hazard layout (3 hazards) is one integer
-ALL_CELLS = [(r, c) for r in range(SIZE) for c in range(SIZE)]
-PROTECTED = {START, EXIT} | set(neighbors(START)) | set(neighbors(EXIT))
-BIT = {c: 1 << i for i, c in enumerate(ALL_CELLS)}
-NEIGHBOR_BITS = {c: sum(BIT[n] for n in neighbors(c)) for c in ALL_CELLS}
+# INFERENCE HELPERS (BIT STORAGE FOR QUICKER RESULTS)
+ALL_CELLS = [(r, c) for r in range(SIZE) for c in range(SIZE)] # list from (0,0) to (5,5)
+PROTECTED = {START, EXIT} | set(neighbors(START)) | set(neighbors(EXIT)) # what cannot be a hazard
+BIT = {c: 1 << i for i, c in enumerate(ALL_CELLS)} # gives each cell a bit value for easier management 
+NEIGHBOR_BITS = {c: sum(BIT[n] for n in neighbors(c)) for c in ALL_CELLS} # each cell and its neighbors in bits 
 
-# every hazard layout the board generator could have produced (its 3 rules), computed once
+# every hazard layout the board generator could have produced
 @lru_cache(maxsize=1)
 def all_valid_layouts():
     layouts = []
-    for combo in combinations(ALL_CELLS, 3):
+    for combo in combinations(ALL_CELLS, 3): # try every placement of 3 prohibited cells 
         layout = frozenset(combo)
-        if not (layout & PROTECTED) and safe_path_exists(layout):
+        if not (layout & PROTECTED) and safe_path_exists(layout): # check if pc are not in S,E and that a safe exists 
             layouts.append(sum(BIT[c] for c in combo))
     return np.array(layouts, dtype=np.int64)
 
-# layouts that are still possible after visiting `cell` and seeing (or not) an alarm there
+# layouts that are still possible after visiting cell and seeing (or not) an alarm there
 def keep_layouts(layouts, cell, alarm):
-    not_hazard = (layouts & BIT[cell]) == 0
-    same_alarm = ((layouts & NEIGHBOR_BITS[cell]) != 0) == alarm
-    return layouts[not_hazard & same_alarm]
+    not_hazard = (layouts & BIT[cell]) == 0 # current cell is not a hazard 
+    same_alarm = ((layouts & NEIGHBOR_BITS[cell]) != 0) == alarm # current cell has (or doesn't have) an alarm 
+    return layouts[not_hazard & same_alarm] # keep layouts with the same state 
 
 # cells that are safe in EVERY layout that is still possible
 def safe_in_all(layouts):
@@ -41,29 +39,27 @@ def safe_in_all(layouts):
     possible = int(np.bitwise_or.reduce(layouts)) # cells that are a hazard in at least one layout
     return {c for c in ALL_CELLS if not possible & BIT[c]}
 
-# expected number of moves still needed to reach the exit, if the robot plays well for `depth` more
-# exploration steps and then assumes a straight line to the exit (optimistic)
+# estimates how many moves the robot will still need to reach the exit
 def expected_cost(pos, layouts, visited, depth):
     safe = safe_in_all(layouts)
-    dist, _ = bfs(pos, safe)
+    dist, _ = bfs(pos, safe) # distance to each safe cell using BFS
     if EXIT in dist: # a safe route to the exit is known, just walk it
         return dist[EXIT]
-    if depth == 0:
+    if depth == 0: # no need to plan anymore, just use manhattan distance 
         return manhattan(pos, EXIT)
-    best = BIG
-    for cell in sorted(safe):
-        if cell in visited or cell == EXIT or cell not in dist:
+    best = BIG 
+    for cell in sorted(safe): # consider each cell in the safe cells 
+        if cell in visited or cell == EXIT or cell not in dist: # only reachable unexplored cells 
             continue
         best = min(best, dist[cell] + expected_after(cell, layouts, visited, depth - 1))
     return best
 
-# average of the cost over the two things that can happen when we step on `cell`: alarm or no alarm
-# (each weighted by how many of the remaining layouts lead to it)
+# expected cost from cell chosen to exit (weighted by alarm possibilities)
 def expected_after(cell, layouts, visited, depth):
     total = 0.0
     for alarm in (True, False):
         remaining = keep_layouts(layouts, cell, alarm)
-        if len(remaining):
+        if len(remaining): # weight the cost based on possibility of alarm 
             total += len(remaining) / len(layouts) * expected_cost(cell, remaining, visited | {cell}, depth)
     return total
 
@@ -108,19 +104,18 @@ class Robot:
         self.kind = goal["mission"]
         self.param = goal.get("target", goal.get("digit"))
         self.tau = tau
-        self.safe = {START, EXIT} | set(neighbors(START)) | set(neighbors(EXIT)) # safe cells we begin with 
-        self.layouts = all_valid_layouts() # hazard layouts that are still possible
-        self.safe |= safe_in_all(self.layouts) # cells that are safe in every possible layout
+        self.layouts = all_valid_layouts() 
+        self.safe = safe_in_all(self.layouts) # cells that are safe in every possible layout
         self.visited = set()
         self.alarm = {}          
         self.seen = {}          
         self.collected = set()
         self.total = 0
-        self.moves_used = 0      # kept in sync with the simulator, the plan's budget check needs it
+        self.moves_used = 0      
         self.last_path = None
-        self.last_goal = None    # goal we picked on the previous move
-        self.last_plan = None    # last plan we logged (exact total)
-        self.exit_route_known = False # have we found a safe route to the exit yet?
+        self.last_goal = None   
+        self.last_plan = None    
+        self.exit_route_known = False 
         self.log = []            
 
     # observation + collection 
@@ -128,22 +123,22 @@ class Robot:
     def observe(self, cell, alarm, prediction, confidence):
         self.visited.add(cell) # add the cell to the visited set
         self.alarm[cell] = alarm # did we trigger an alarm? 
-        if not alarm: # no alarm: the neighbors are safe 
+        if not alarm: # no alarm: the neighbors are safe, add them 
             self.safe.update(neighbors(cell))
         # keep only the layouts that match this observation, then certify what is safe in all of them
         remaining = keep_layouts(self.layouts, cell, alarm)
-        if len(remaining): # (if nothing matches, something is off, fall back on the rule above only)
+        if len(remaining): # if nothing matches, something is off, fall back on the rule above only
             self.layouts = remaining
         before = set(self.safe)
-        self.safe |= safe_in_all(self.layouts)
-        new = sorted(self.safe - before) # newly certified cells (the ones certified by the no-alarm rule are in `before` now)
+        self.safe |= safe_in_all(self.layouts) # update the safe cells with the new layouts 
+        new = sorted(self.safe - before) # newly certified cells 
         status = "ALARM" if alarm else "no alarm"
         self.log.append(f"{cell}: {status}, certified {new}" if new else f"{cell}: {status}, nothing new")
 
-        if prediction is None: # start cell has no digit              
+        if prediction is None: # start cell has no digit so don't declare the digit            
             return False
         
-        self.seen[cell] = (prediction, confidence) # add the prediction to what we've seen 
+        self.seen[cell] = (prediction, confidence) # add the prediction to the digits we've seen 
         if cell in self.collected: # revisiting a cell we already collected, nothing to do
             self.log.append(f"{cell}: already collected")
             return False
@@ -164,19 +159,18 @@ class Robot:
             return prediction == self.param
         if self.kind == "exact_total": 
             remaining = self.param - self.total # points we still need
-            # a 0 adds nothing but still risks a wrong declaration
-            if prediction == 0 or prediction > remaining: # don't collect if it would overshoot
+            if prediction == 0 or prediction > remaining: # don't collect if it would overshoot or if it's 0 (doesn't add anything)
                 return False
             plan = self._best_plan(cell, self.moves_used)
             return plan is not None and cell in plan # only collect digits that belong to a plan 
         return False
 
-    # exact total: cheapest set of seen digits that adds up exactly to what we still need
-    # returns the order to visit them in, or None if no affordable combination is known yet
+    # for the mission exact total 
     def _best_plan(self, position, moves_used):
         remaining = self.param - self.total
         if remaining <= 0:
             return None
+        
         # seen, confident, not collected yet, and not bigger than what we still need
         cands = [(c, d) for c, (d, conf) in self.seen.items()
                  if c not in self.collected and conf >= self.tau and 0 < d <= remaining]
@@ -186,7 +180,7 @@ class Robot:
         # distances between the robot and every candidate (through safe cells only)
         dmap = {n: bfs(n, self.safe)[0] for n in {position, *[c for c, _ in cands]}}
         cands.sort(key=lambda cd: (dmap[position].get(cd[0], 99), cd[0])) # nearest first
-        # suffix[i] = biggest sum still reachable using candidates i, i+1, ... 
+        # biggest sum still reachable after collecting each candidate (starting by nearest)
         suffix = [0] * (len(cands) + 1)
         for i in range(len(cands) - 1, -1, -1):
             suffix[i] = suffix[i + 1] + cands[i][1]
@@ -214,7 +208,7 @@ class Robot:
         best = [None, None] # [cost, order] of the cheapest plan found so far
         count = [0]
 
-        # try every combination of candidates whose digits add up to exactly `remaining`
+        # try every combination of candidates whose digits add up to exactly "remaining"
         def search(i, chosen, total):
             if count[0] >= MAX_SUBSETS:
                 return
@@ -250,7 +244,7 @@ class Robot:
             return None
         
         dist, prev = bfs(position, self.safe)
-        # first time a safe route to the exit exists, write it in the log (visible adaptation)
+        # first time a safe route to the exit exists, write it in the log 
         if not self.exit_route_known and EXIT in dist:
             self.exit_route_known = True
             self.log.append(f"EXIT ROUTE FOUND at {position}: safe path of {dist[EXIT]} steps exists")
@@ -261,7 +255,7 @@ class Robot:
             return None
         path = path_to(prev, goal) # build path to target 
 
-        # we dropped a target before reaching it, write it in the log (visible adaptation)
+        # we dropped a target before reaching it, write it in the log 
         if self.last_goal is not None and goal != self.last_goal and self.last_goal not in self.visited and self.last_goal != EXIT:
             self.log.append(f"GOAL CHANGED at {position}: {self.last_goal} -> {goal}")
         self.last_goal = goal
