@@ -14,6 +14,8 @@ from board import assign_images, generate_board, load_mnist_test
 from simulator import Simulator
 from navigation import run_robot
 from digit_classifier.classifier import DigitClassifier
+from evaluation import evaluate_run
+
 
 def adapt_goal(chatbot_goal):
     """Translate the chatbot goal to the format expected by Simulator."""
@@ -58,6 +60,7 @@ def main():
     print("Result:", final_obs["status"], "| moves:", final_obs["moves_used"],
           "| score:", final_obs["score"])
     print("\n".join(robot.log))
+    print(evaluate_run(simulator, final_obs))
 
 if __name__ == "__main__":
     main()
