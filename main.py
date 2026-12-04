@@ -1,6 +1,5 @@
 """Connect the chatbot goal to the grid simulator."""
 
-import runpy
 import sys
 from pathlib import Path
 
@@ -15,6 +14,7 @@ from simulator import Simulator
 from navigation import run_robot
 from digit_classifier.classifier import DigitClassifier
 from evaluation import evaluate_run
+from chatbot import chatbot
 
 
 def adapt_goal(chatbot_goal):
@@ -32,9 +32,8 @@ def adapt_goal(chatbot_goal):
 
 
 def main():
-    # Run the existing chatbot script and get its final structured goal.
-    chatbot_state = runpy.run_path(str(ROOT_DIR / "2_chatbot.py"))
-    chatbot_goal = chatbot_state["goal"]
+    # Use the same rule-based chatbot as the Streamlit app.
+    chatbot_goal = chatbot()
     if chatbot_goal is None:
         print("No valid mission was selected. The environment will not start.")
         return
