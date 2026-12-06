@@ -1,14 +1,15 @@
-"""Connect the chatbot goal to the grid simulator."""
+# Connect the chatbot goal to the grid simulator
 
 import sys
 from pathlib import Path
 
-
+# Add the src directory to the Python path so that the modules can be imported
 ROOT_DIR = Path(__file__).resolve().parent
 SRC_DIR = ROOT_DIR / "src"
 if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
+# Import the necessary modules from the src directory
 from board import assign_images, generate_board, load_mnist_test
 from simulator import Simulator
 from navigation import run_robot
@@ -16,11 +17,12 @@ from digit_classifier.classifier import DigitClassifier
 from evaluation import evaluate_run
 from chatbot import chatbot
 
-
+# This function translates the chatbot goal to the format 
+# expected by the Simulator. 
 def adapt_goal(chatbot_goal):
-    """Translate the chatbot goal to the format expected by Simulator."""
     intent = chatbot_goal["intent"]
 
+# 
     if intent == "exact_total":
         return {"mission": "exact_total", "target": chatbot_goal["target"]}
     if intent == "fewest_steps":
