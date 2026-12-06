@@ -117,6 +117,9 @@ class Robot:
         self.last_plan = None    
         self.exit_route_known = False 
         self.log = []            
+        self.observation_history = []
+        self.decision_history = []
+        self._latest_newly_certified = []
 
     # observation + collection 
     # call on every arrival, returns True if the robot wants to declare prediction
@@ -132,8 +135,16 @@ class Robot:
         before = set(self.safe)
         self.safe |= safe_in_all(self.layouts) # update the safe cells with the new layouts 
         new = sorted(self.safe - before) # newly certified cells 
+        self._latest_newly_certified = new
         status = "ALARM" if alarm else "no alarm"
         self.log.append(f"{cell}: {status}, certified {new}" if new else f"{cell}: {status}, nothing new")
+        self.observation_history.append({
+            "cell": cell,
+            "alarm": alarm,
+            "newly_certified": new,
+            "safe_cells": len(self.safe),
+            "candidate_layouts": len(self.layouts),
+        })
 
         if prediction is None: # start cell has no digit so don't declare the digit            
             return False
@@ -249,6 +260,17 @@ class Robot:
             self.exit_route_known = True
             self.log.append(f"EXIT ROUTE FOUND at {position}: safe path of {dist[EXIT]} steps exists")
         goal = self._pick_goal(position, moves_used, dist)
+
+        self.decision_history.append({
+            "move": moves_used,
+            "position": position,
+            "previous_goal": self.last_goal,
+            "chosen_goal": goal,
+            "goal_changed": self.last_goal is not None and goal != self.last_goal,
+            "newly_certified": list(self._latest_newly_certified),
+            "safe_cells": len(self.safe),
+            "candidate_layouts": len(self.layouts),
+        })
 
         # reached target or no reachable target from here 
         if goal is None or goal == position:
