@@ -71,19 +71,19 @@ The dataset and trained model are already included; normal use does not download
 From the repository root, run:
 
 ```bash
-python -m streamlit run src/app.py --server.port 8504
+streamlit run src/app.py
 ```
 
 Open the URL printed in the terminal, normally:
 
 ```text
-http://localhost:8504
+http://localhost:8501
 ```
 
 In the **Chatbot mission** field, try one of these commands:
 
 ```text
-Reach the exit with exactly 8 points
+Reach the exit with exactly x points
 Get to the exit in the least steps possible
 Collect as many ones as possible
 ```
@@ -125,7 +125,7 @@ Type a mission when prompted. The terminal prints the initial environment, final
 The evaluation dashboard runs the existing production robot on all three missions with the same selected board seed and 40-move budget. It shows mission results, moves, digit collection, certified-safe cells, remaining candidate hazard layouts, and decision revisions.
 
 ```bash
-python -m streamlit run src/evaluation_app.py --server.port 8505
+streamlit run src/evaluation_app.py --server.port 8505
 ```
 
 Open:

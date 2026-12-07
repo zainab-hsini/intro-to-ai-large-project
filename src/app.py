@@ -365,6 +365,8 @@ st.caption("Every value below is computed from the robot's surviving bitmask lay
            "It does not read the hidden board during gameplay.")
 render_live_inference(robot, sim.position)
 
+# If the robot has made any inferences, display a line chart of the 
+# number of certified-safe cells and remaining candidate layouts after each observation.
 history = st.session_state.belief_history
 if history:
     st.markdown("**Inference progress after each robot observation**")
